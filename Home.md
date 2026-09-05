@@ -1,15 +1,36 @@
 # 🎧 音跃 SonicRoute
 
-Windows 10/11 **按应用音频快速切换**工具：一键切换单个应用的输出设备 / 音量 / 静音，**不改系统默认设备**。基于 EarTrumpet 已验证的 Per-App Audio Routing（`IAudioPolicyConfigFactory` / `SetPersistedDefaultAudioEndpoint`）。
+Windows 10/11 **按应用音频快速切换**工具：一键切换**单个应用**的输出设备 / 音量 / 静音，**不改系统默认设备**。基于 EarTrumpet 已验证的 Windows Per-App Audio Routing 机制（`IAudioPolicyConfigFactory` / `SetPersistedDefaultAudioEndpoint`），不猜 API。
 
 作者：[困困困](https://github.com/kunkunkunQoQ) ｜ 最新版本 **v1.11** ｜ Win10/11 x64 ｜ C# / .NET 8 / WPF
 
+## 这是什么
+
+玩游戏 / 直播 / 开会时，经常需要在**耳机、音箱、显示器、虚拟声卡**之间来回切换，系统音量合成器要一步步点。音跃让你：
+
+- **一键**把「正在用的应用」（如游戏、Chrome、Discord）的输出切到任意设备
+- **滚轮 / 快捷键**随时调当前应用音量、一键静音
+- 单独给每个应用设置设备，**不影响其他应用、不改系统默认设备**
+- 每个应用可以记住自己的设备（持久化，重启后依然生效）
+
 ## 快速开始
 
-1. 下载：[GitHub Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases) ｜ [微软商店](https://apps.microsoft.com/detail/9NQZGRTPM1NT)
-2. 绿色版解压即用；轻量版需 [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0)
-3. 驻留托盘：**单击**托盘图标 → 快捷面板｜**双击** → 完整界面｜系统托盘右侧任务栏**滚轮** → 调当前应用音量（OSD 实时提示）
+1. **下载**（三选一）：
+   - 🟢 **绿色免安装版**：解压即用，内置 .NET 运行时
+   - ⚡ **轻量版（Lite）**：体积小、内存低，需 [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0)
+   - 🛍 **[微软商店版](https://apps.microsoft.com/detail/9NQZGRTPM1NT)**：自动更新
+2. 运行后驻留**系统托盘**（右下角喇叭图标旁）
+3. 三种基本操作：
+   - **单击**托盘图标 → 弹出快捷面板（快速切设备 / 音量 / 静音）
+   - **双击**托盘图标 → 打开完整管理界面
+   - 鼠标放到**系统托盘右侧任务栏**区域滚轮 → 直接调当前应用音量（OSD 实时提示）
 
-## 页面导航
+## 更多
 
-[[功能特性]] ｜ [[快捷键]] ｜ [[常见问题]] ｜ [[版本规范]] ｜ [[更新日志]] ｜ [[技术实现]]
+- 详细功能说明 → [[功能特性]]
+- 操作步骤教程 → [[使用指南]]
+- 完整快捷键表 → [[快捷键]]
+- 问题排查 → [[常见问题]]
+- 版本规则与发布信息 → [[版本规范]]
+- 版本更新内容 → [[更新日志]]
+- 底层实现原理 → [[技术实现]]
