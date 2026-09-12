@@ -15,8 +15,19 @@ Windows 10/11 音频控制中心：**当前应用 / 全局应用 / 系统默认*
 
 - GitHub 仓库：[kunkunkunQoQ/SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute)
 - 微软商店：[音跃 SonicRoute](https://apps.microsoft.com/detail/9NQZGRTPM1NT)（推荐，自动更新）
+- 许可证：[MIT License](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE)
 - 作者：[哔哩哔哩](https://b23.tv/TDqSAKM) ｜ [爱发电](https://www.ifdian.net/a/koukou021)
 
 ## 🙏 致谢
 
 特别感谢 **[EarTrumpet](https://github.com/File-New-Project/EarTrumpet)**——本项目按应用音频路由（Per-App Audio Routing）底层实现方式参考其已验证的 API 用法（并非移植其代码）。
+
+## 📄 许可证
+
+本项目以 [MIT License](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE) 开源发布。
+
+- ✅ **可自由使用**：商用、修改、分发、私用、再许可均可
+- 📄 **需保留**：分发时须附带原版权声明与许可声明（即 LICENSE 文件）
+- ⚠️ **免责**：软件按"原样"提供，不附带任何明示或暗示的担保；作者不对因使用本软件产生的损失承担责任
+
+© 2026 kunkunkunQoQ
