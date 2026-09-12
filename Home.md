@@ -19,4 +19,4 @@ Windows 10/11 音频控制中心：**当前应用 / 全局应用 / 系统默认*
 
 ## 🙏 致谢
 
-特别感谢 **[EarTrumpet](https://github.com/File-New-Project/EarTrumpet)**——本项目按应用音频路由（Per-App Audio Routing）底层实现参考其开源代码移植而来。
+特别感谢 **[EarTrumpet](https://github.com/File-New-Project/EarTrumpet)**——本项目按应用音频路由（Per-App Audio Routing）底层实现方式参考其已验证的 API 用法（并非移植其代码）。
