@@ -1,32 +1,41 @@
-# 🎧 音跃 SonicRoute · Windows 音频枢纽
+# 🎧 音跃 SonicRoute
 
-Windows 10/11 音频控制中心：**当前应用 / 全局应用 / 系统默认**三档音频路由、按应用音量与静音、设备管理，一个托盘入口全盘掌控。
+用托盘面板、快捷键、任务栏滚轮和自动化控制 Windows 每个应用的声音。
 
-**[v1.20 正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.20)**：新增每应用声音活动、可关闭 OSD 音量条、自动化手动执行/复制/启动触发和 `sr` 短命令，改进界面、拖动与后台处理。当前最新稳定版为 v1.20；商店 1.20 包已制作，尚未提交审核。
+**当前正式版：[v1.20](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.20)** · Windows 10 2004+ / Windows 11 · Lite x64 / Legacy x64 / Lite ARM64（实验）
 
-## 页面导航
+## 从这里开始
 
-- [使用指南](01-使用指南) —— 从安装到进阶的分步教程
-- [功能特性](02-功能特性) —— 全部功能详解
-- [快捷键](03-快捷键) —— 默认按键表 + 自定义规则
-- [常见问题](04-常见问题) —— 排查与技巧
-- [技术实现](05-技术实现) —— 底层实现原理
-- [版本相关](06-版本相关) —— 版本号规则、发布规则与更新日志
-- [命令行执行规则](07-命令行执行规则) —— `sr "规则名"` 直接执行自动化
+1. [选择版本并启动](01-使用指南#1-安装与首次启动)。
+2. 在「设置 → 保留的设备」勾选常用设备，单击托盘打开快速面板。
+3. [使用快捷键](03-快捷键)，或 [创建自动化规则](08-自动化规则) 完成重复操作。
 
-## 相关链接
+## 按需要找文档
 
-- GitHub 仓库：[kunkunkunQoQ/SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute)
-- 微软商店：[音跃 SonicRoute](https://apps.microsoft.com/detail/9NQZGRTPM1NT)（推荐，自动更新）
-- 许可证：[MIT License](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE)
-- 作者：[哔哩哔哩](https://b23.tv/TDqSAKM) ｜ [爱发电](https://www.ifdian.net/a/koukou021)
+| 需要做什么 | 页面 |
+|---|---|
+| 安装、打开面板、调整音量和设备 | [01 · 使用指南](01-使用指南) |
+| 了解有哪些功能及其作用范围 | [02 · 功能特性](02-功能特性) |
+| 查看默认按键、修改或清除绑定 | [03 · 快捷键](03-快捷键) |
+| 排查缺少运行库、应用不显示、声音活动或命令问题 | [04 · 常见问题](04-常见问题) |
+| 了解源码结构、音频接口、性能机制与构建方法 | [05 · 技术实现](05-技术实现) |
+| 下载当前版本、查看 1.20 更新与发布状态 | [06 · 版本相关](06-版本相关) |
+| 用 `sr "规则名称或ID"` 从终端或脚本执行规则 | [07 · 命令行执行规则](07-命令行执行规则) |
+| 配置触发条件、操作步骤、复制及拖动排序 | [08 · 自动化规则](08-自动化规则) |
+| 查阅旧版本变化与详细历史日志 | [09 · 版本历史](09-版本历史) |
 
-## 📄 许可证
+## 1.20 主要变化
 
-本项目以 [MIT License](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE) 开源发布。
+- 简洁面板显示每应用实时声音活动，主题中可完全关闭；默认高度为 450px。
+- OSD 可显示音量进度条，支持外观与位置调整，文字配色适应深浅主题。
+- 自动化支持立即执行、规则/步骤复制、软件启动触发、明确静音、相对音量与全局麦克风控制。
+- `sr` 短命令直接调用运行中的软件执行规则；改进面板、展开动画与步骤拖动。
+- 优化后台轮询、缓存、界面复用、Legacy 切页和 OSD 更新流程。
 
-- ✅ **可自由使用**：商用、修改、分发、私用、再许可均可
-- 📄 **需保留**：分发时须附带原版权声明与许可声明（即 LICENSE 文件）
-- ⚠️ **免责**：软件按"原样"提供，不附带任何明示或暗示的担保；作者不对因使用本软件产生的损失承担责任
+ARM64 仍为实验版，尚未完成真机完整验证。商店 1.20 x64 Lite 包已在本地制作，尚未提交审核；商店版本以上架状态为准。
 
-© 2026 kunkunkunQoQ
+## 项目链接
+
+[GitHub 源码](https://github.com/kunkunkunQoQ/SonicRoute) · [下载正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [反馈问题](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [作者哔哩哔哩](https://b23.tv/TDqSAKM) · [爱发电](https://www.ifdian.net/a/koukou021)
+
+项目采用 [MIT License](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE)，分发时请保留版权与许可说明。

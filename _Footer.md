@@ -1,0 +1,1 @@
+[Wiki 首页](Home) · [下载最新稳定版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · [反馈问题](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [MIT License](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE)
