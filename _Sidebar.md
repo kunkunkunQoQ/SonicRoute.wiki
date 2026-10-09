@@ -1,6 +1,6 @@
 ## 音跃 SonicRoute
 
-[Wiki 首页](Home) · [下载 v1.20](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.20)
+[Wiki 首页](Home) · [下载 v1.21](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.21)
 
 ### 使用
 
