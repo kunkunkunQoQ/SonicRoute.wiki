@@ -4,7 +4,7 @@
 
 **当前正式版：[v1.22](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.22)** · 2026-10-11 · Windows 10 2004+ / Windows 11 · Lite x64 / Legacy x64 / Lite ARM64（实验）
 
-v1.22 修复复制执行命令卡顿与失败处理，并统一菜单排版。发布验证结果与适用范围见 [版本相关](08-版本相关)。
+v1.22 修复复制执行命令卡顿与失败处理，并统一菜单排版。下载与更新说明见 [版本相关](08-版本相关)。
 
 ## 从这里开始
 
@@ -28,12 +28,12 @@ v1.22 修复复制执行命令卡顿与失败处理，并统一菜单排版。�
 
 ## 1.22 主要变化
 
-- 复制执行命令改用后台剪贴板写入及有限重试；自动化、音量预设和托盘菜单采用统一排版。
-- Lite 与 Legacy 已完成发布构建与回归；九语言资源和帮助入口检查通过。
-- ARM64 仅完成编译，未做真机验证；本次没有新正式 EXE 性能测量。商店包构建并核对身份与 EXE 匹配，但尚未提交上架。
-- 0% 透明度下拖动面板的问题仍未修复。
+- 精简商店自启动接口；商店版与普通版开机自启分别控制，窗口激活互不混用。
+- 自动化页面按需加载；托盘、自动化和音量预设菜单统一样式。
+- 修复复制执行命令卡顿，并修正九种语言文案。
 
-v1.21 的历史改动及验证边界见 [版本历史](09-版本历史)。
+旧版更新日志见 [版本历史](09-版本历史)。
+
 ## 项目链接
 
 [GitHub 源码](https://github.com/kunkunkunQoQ/SonicRoute) · [下载正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [反馈问题](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [作者哔哩哔哩](https://b23.tv/TDqSAKM) · [爱发电](https://www.ifdian.net/a/koukou021)
