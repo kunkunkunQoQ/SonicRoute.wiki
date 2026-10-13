@@ -1,6 +1,6 @@
 # 🎧 音跃 SonicRoute
 
-<img src="https://raw.githubusercontent.com/wiki/kunkunkunQoQ/SonicRoute/images/mascot/welcome.png" width="88" align="right" alt="音跃看板娘挥手欢迎">
+<a href="https://github.com/kunkunkunQoQ/SonicRoute/wiki/01-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97" title="从使用指南开始"><img src="https://raw.githubusercontent.com/wiki/kunkunkunQoQ/SonicRoute/images/mascot/download.png" width="96" align="right" alt="音跃看板娘挥手欢迎，进入使用指南"></a>
 
 **把每个应用的声音，送到你想要的设备。**
 
