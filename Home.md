@@ -1,8 +1,11 @@
 # 🎧 音跃 SonicRoute
 
-<img align="right" src="https://github.com/user-attachments/assets/b2c49c9c-0093-4f33-a60b-47fbe7c89c65" alt="音跃 SonicRoute 看板娘标准立绘" width="180">
-
-为每个应用分别设置播放和录音设备，再通过当前应用识别、[快捷键](03-快捷键)、托盘区域滚轮和[快捷面板、应用面板](02-功能特性)调整设备与音量。自动化规则可组合重复操作，也可用 `sr "规则名称或ID"` 从终端或脚本执行（[自动化规则](04-自动化规则) · [命令行](05-命令行执行规则)）。
+<table>
+<tr>
+<td align="center" valign="middle" width="188"><img src="https://github.com/user-attachments/assets/de6fed82-12a4-4437-9cc1-117374607866" alt="音跃看板娘指向功能介绍和文档入口" width="164"></td>
+<td valign="middle"><b>跟我把声音安排好吧。</b><br><br>为每个应用选择播放和录音设备，配合当前应用识别、快捷键、托盘滚轮和快捷面板调整设备与音量。<br><br>常用操作还可组合成 <a href="https://github.com/kunkunkunQoQ/SonicRoute/wiki/04-%E8%87%AA%E5%8A%A8%E5%8C%96%E8%A7%84%E5%88%99">自动化规则</a>，或用 <a href="https://github.com/kunkunkunQoQ/SonicRoute/wiki/05-%E5%91%BD%E4%BB%A4%E8%A1%8C%E6%89%A7%E8%A1%8C%E8%A7%84%E5%88%99"><code>sr "规则名称或ID"</code></a> 执行。<br><br><a href="https://github.com/kunkunkunQoQ/SonicRoute/wiki/01-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97">开始使用 →</a> · <a href="https://github.com/kunkunkunQoQ/SonicRoute/wiki/02-%E5%8A%9F%E8%83%BD%E7%89%B9%E6%80%A7">功能说明 →</a> · <a href="https://github.com/kunkunkunQoQ/SonicRoute/wiki/06-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98">遇到问题？</a></td>
+</tr>
+</table>
 
 **当前正式版：[v1.22](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.22)** · 2026-10-11 · Windows 10 2004+ / Windows 11 · Lite x64 / Legacy x64 / Lite ARM64（实验）
 
