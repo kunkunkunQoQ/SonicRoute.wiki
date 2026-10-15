@@ -1,11 +1,12 @@
 ## 音跃 SonicRoute
 
-[Wiki 首页](Home) · [下载 v1.22](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.22)
+[Wiki 首页](Home) · [下载最新正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest)
 
 ### 使用
 
 - [01 · 使用指南](01-使用指南)
 - [02 · 功能特性](02-功能特性)
+- [10 · 同类应用对比](10-同类应用对比)
 - [03 · 快捷键](03-快捷键)
 
 ### 自动化
