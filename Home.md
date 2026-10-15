@@ -1,7 +1,5 @@
 # 🎧 音跃 SonicRoute
 
-<a href="https://github.com/kunkunkunQoQ/SonicRoute/wiki/01-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97" title="从使用指南开始"><img src="https://raw.githubusercontent.com/wiki/kunkunkunQoQ/SonicRoute/images/mascot/download.png" width="96" align="right" alt="音跃看板娘挥手欢迎，进入使用指南"></a>
-
 **把每个应用的声音，送到你想要的设备。**
 
 SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏与通话走耳机，为应用分别选择播放与录音设备，再用快捷键、托盘区域滚轮和快速面板控制声音。
@@ -15,6 +13,8 @@ Windows 10 2004+ / Windows 11 · Lite x64 / Legacy x64 / Lite ARM64（实验）
 [下载正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [开始使用](01-使用指南)
 
 ## 从这里开始
+
+<a href="https://github.com/kunkunkunQoQ/SonicRoute/wiki/01-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97" title="从使用指南开始"><img src="https://raw.githubusercontent.com/wiki/kunkunkunQoQ/SonicRoute/images/mascot/welcome-guide.png" width="68" align="right" alt="看板娘轻轻示意从左侧的入门步骤开始"></a>
 
 1. [选择适合的版本](08-版本相关)，启动后双击托盘图标打开完整界面。
 2. 在「设置 → 保留的设备」勾选常用输出与输入设备。
