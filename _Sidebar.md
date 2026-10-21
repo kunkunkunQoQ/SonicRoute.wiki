@@ -1,26 +1,30 @@
-## 音跃 SonicRoute
+## 🎧 音跃 SonicRoute
 
-[Wiki 首页](Home) · [下载最新正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest)
+[🏠 Wiki 首页](Home) · [📥 下载最新正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest)
 
-### 使用
+---
 
-- [01 · 使用指南](01-使用指南)
-- [02 · 功能特性](02-功能特性)
-- [03 · 快捷键](03-快捷键)
+### 📖 日常使用
 
-### 自动化
+- [01 · 快速上手与日常使用](01-使用指南)
+- [02 · 核心机制与路由规则](02-功能特性)
+- [03 · 全局快捷键与无感盲操](03-快捷键)
 
-- [04 · 自动化规则](04-自动化规则)
-- [05 · 命令行执行规则](05-命令行执行规则)
+### 🤖 自动化与极客联动
 
-### 排查与开发
+- [04 · 自动化规则与配方库](04-自动化规则)
+- [05 · 命令行与第三方联动](05-命令行执行规则)
 
-- [06 · 常见问题](06-常见问题)
-- [07 · 技术实现](07-技术实现)
+### 🛠 排查与底层架构
 
-### 版本
+- [06 · 常见问题与排障指南](06-常见问题)
+- [07 · 架构设计与技术实现](07-技术实现)
 
-- [08 · 版本相关](08-版本相关)
-- [09 · 版本历史](09-版本历史)
+### 📌 版本与归档
 
-[问题反馈](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [源码](https://github.com/kunkunkunQoQ/SonicRoute)
+- [08 · 版本选型与下载指南](08-版本相关)
+- [09 · 版本历史与更新档案](09-版本历史)
+
+---
+
+[💬 问题反馈](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [💻 源码仓库](https://github.com/kunkunkunQoQ/SonicRoute)
