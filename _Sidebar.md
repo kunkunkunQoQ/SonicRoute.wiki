@@ -24,8 +24,7 @@
 
 - [08 · 版本选型与下载指南](08-版本相关)
 - [09 · 版本历史与更新档案](09-版本历史)
-- [🤖 机器上下文索引 (LLM Engine)](AI)
 
 ---
 
-[💬 问题反馈](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [💻 源码仓库](https://github.com/kunkunkunQoQ/SonicRoute)
+[💬 问题反馈](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [💻 源码仓库](https://github.com/kunkunkunQoQ/SonicRoute) · <sub>[🤖 AI Context](AI)</sub>
