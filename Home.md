@@ -6,11 +6,11 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 
 常用操作可自由组合成 [自动化规则](04-自动化规则)，并通过 `sr "规则名称或ID"` 从终端、脚本或硬件旋钮即时调用（[命令行说明](05-命令行执行规则)）。
 
-**当前正式版：[v1.24](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.24)** · 2026-10-20 发布
+**当前正式版：[v1.25](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.25)** · 2026-10-22 发布
 
-`Windows 10 2004+ / Windows 11` · `Lite x64` / `Legacy x64` / `Lite ARM64（实验）` · 九种语言 · MIT 协议
+`Windows 10 2004+ / Windows 11` · `Lite .NET 10` / `Lite NET8` / `Legacy x64` / `Lite ARM64（实验）` · 九种语言 · MIT 协议
 
-📥 [下载正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · [Microsoft Store 商店安装](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [开始使用指南](01-使用指南) · [GitHub 源码](https://github.com/kunkunkunQoQ/SonicRoute)
+📥 [下载正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · [Microsoft Store 商店页面（在架版本以页面为准）](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [开始使用指南](01-使用指南) · [GitHub 源码](https://github.com/kunkunkunQoQ/SonicRoute)
 
 ---
 
@@ -37,12 +37,12 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 > **A：会！** 应用音频路由由 Windows 系统音频引擎原生持久化保存；关闭 SonicRoute 后设置依然生效。仅快捷键、托盘滚轮和自动化规则需要软件在后台常驻运行。
 
 > [!NOTE]
-> **Q：启动提示缺少 .NET 8 桌面运行库怎么办？**
-> **A**：您可以点击上方链接安装微软官方 [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0)，或者直接下载解压即用的 **Legacy x64** 版本（依赖系统自带的 .NET Framework 4.8，免装任何额外运行库）。
+> **Q：启动提示缺少桌面运行库怎么办？**
+> **A**：请按下载包选择对应架构的 [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0) 或 [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0)。默认 Lite 使用 .NET 10，NET8 兼容版使用 .NET 8；Legacy x64 使用 .NET Framework 4.8。
 
 > [!NOTE]
-> **Q：软件常驻后台会占用 CPU 或耗电吗？**
-> **A：几乎为零。** SonicRoute 采用纯 Windows 系统底层事件监听架构，闲时完全挂起等待事件通知，CPU 占用率 0%，无任何高频无用后台轮询定时器。
+> **Q：软件在后台如何检测应用变化？**
+> **A：** SonicRoute 优先响应 Windows 系统事件，并保留必要的每秒进程快照兜底；不需要的数据按需清理。实际资源占用会随设备和使用情况变化。
 
 ---
 
@@ -57,12 +57,12 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 
 ---
 
-## 🚀 1.24 主要变化
+## 🚀 1.25 主要变化
 
-- **自动化起步模板**：点「新建规则」旁的示例按钮直接选择场景草稿，补齐参数保存后启用。
-- **最近执行详情**：实验设置中可选开启（默认关闭、可设存储上限），按需两段滚动查看规则与每步耗时。
-- **逐应用图标导入**：应用页可导入 PNG/JPEG/ICO 或恢复默认；无图标时自动显示首字占位，配置备份内嵌图标。
-- **性能与读取取消**：执行详情按需异步读取并及时取消过时请求，配置传输与图标复用后台路径。
+- **.NET 10 默认 Lite**：同时提供带 `-NET8` 后缀的 .NET 8 兼容包和 Legacy x64。
+- **便携版更新**：用户确认后下载并校验更新，自动检查默认关闭，更新资源按运行时和架构匹配。
+- **事件优先检测**：复用系统事件并保留必要的每秒进程快照兜底，按需清理资源。
+- **界面维护**：恢复滑块模板并保留原有点击、拖动、触控和触控笔支持。
 
 ---
 
