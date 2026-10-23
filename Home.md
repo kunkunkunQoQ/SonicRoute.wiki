@@ -72,7 +72,7 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 
 ## 🔗 项目链接与许可
 
-[GitHub 源码仓库](https://github.com/kunkunkunQoQ/SonicRoute) · [下载最新正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [反馈建议与问题](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [作者哔哩哔哩](https://b23.tv/TDqSAKM) · [爱发电赞助](https://www.ifdian.net/a/koukou021)
+[GitHub 源码仓库](https://github.com/kunkunkunQoQ/SonicRoute) · [下载最新正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [反馈建议与问题](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [作者哔哩哔哩](https://b23.tv/TDqSAKM) · [爱发电赞助](https://afdian.com/a/koukou021)
 
 项目采用 [MIT License](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE) 开源协议，分发与修改请保留版权与许可声明。
 
