@@ -9,7 +9,7 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 
 **当前正式版：[v1.29](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.29)** · 2026-10-27 发布
 
-`Windows 10 2004+ / Windows 11` · `Lite .NET 10` / `Lite NET8` / `Legacy x64` / `Lite ARM64（实验）` · 九种语言 · MIT 协议
+`Windows 10 2004+ / Windows 11` · `Lite .NET 10` / `Legacy x64` / `Lite ARM64（实验）` · 九种语言 · MIT 协议
 
 📥 [下载正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · [Microsoft Store 商店页面（在架版本以页面为准）](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [开始使用指南](01-使用指南) · [GitHub 源码](https://github.com/kunkunkunQoQ/SonicRoute)
 
@@ -43,7 +43,7 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 
 > [!NOTE]
 > **Q：启动提示缺少桌面运行库怎么办？**
-> **A**：请按下载包选择对应架构的 [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0) 或 [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0)。默认 Lite 使用 .NET 10，NET8 兼容版使用 .NET 8；Legacy x64 使用 .NET Framework 4.8。
+> **A**：请根据下载包安装匹配架构的 [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)；Legacy x64 基于系统自带的 .NET Framework 4.8，免装任何外部运行库。历史 NET8 兼容版现已下架停止维护，后续新版本不再提供，请迁移至 .NET 10 或 Legacy 版。
 
 > [!NOTE]
 > **Q：软件在后台如何检测应用变化？**
