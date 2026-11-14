@@ -27,4 +27,4 @@
 
 ---
 
-[💬 问题反馈](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [💻 源码仓库](https://github.com/kunkunkunQoQ/SonicRoute) · <sub>[🤖 AI Context](AI)</sub>
+[💬 问题反馈](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [📜 Source Available 1.0](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE) · [💻 源码仓库](https://github.com/kunkunkunQoQ/SonicRoute) · <sub>[🤖 AI Context](AI)</sub>

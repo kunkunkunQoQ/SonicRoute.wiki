@@ -9,7 +9,7 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 
 **当前正式版：[v1.32](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.32)** · 2026-11-14 发布
 
-`Windows 10 2004+ / Windows 11` · `Full .NET 10（含手机集成）` / `Lite .NET 10` / `Legacy x64` / `ARM64（实验）` · 九种语言 · MIT 协议
+`Windows 10 2004+ / Windows 11` · `Full .NET 10（含手机集成）` / `Lite .NET 10` / `Legacy x64` / `ARM64（实验）` · 九种语言 · SonicRoute Source Available License 1.0（历史 MIT 版本既有权利保留）
 
 📥 [下载正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · [Microsoft Store 商店页面（在架版本以页面为准）](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [开始使用指南](01-使用指南) · [GitHub 源码](https://github.com/kunkunkunQoQ/SonicRoute)
 
@@ -78,6 +78,6 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 
 [GitHub 源码仓库](https://github.com/kunkunkunQoQ/SonicRoute) · [下载最新正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [反馈建议与问题](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [作者哔哩哔哩](https://b23.tv/TDqSAKM) · [爱发电赞助](https://afdian.com/a/koukou021)
 
-项目采用 [MIT License](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE) 开源协议，分发与修改请保留版权与许可声明。
+项目自 **2026-11-14**（提交 `442dac3`）起采用 [SonicRoute Source Available License 1.0](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE) 协议（Source Available，非 OSI 开源协议）：个人与组织内部使用免费，未经书面授权禁止商业转售、付费捆绑、付费分发、闭源衍生及冒充官方；历史 MIT 版本（包括原始 `v1.32`、`v1.31` 及更早版本）既有权利继续有效，第三方代码保留各自原协议（见 [第三方声明](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/packaging/AndroidLab/THIRD-PARTY-NOTICES.md)）。
 
 <div align="right"><sub><a href="AI" title="AI / LLM Context">🤖 AI Context</a></sub></div>
