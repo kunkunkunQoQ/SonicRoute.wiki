@@ -12,6 +12,7 @@ SCHEMA_SPEC:
   wiki_root: "https://github.com/kunkunkunQoQ/SonicRoute/wiki"
   download_latest: "https://github.com/kunkunkunQoQ/SonicRoute/releases/latest"
   store_url: "https://apps.microsoft.com/detail/9NQZGRTPM1NT"
+  store_lite_url: "https://apps.microsoft.com/detail/9N37LQ8SMLF6"
   license: "SonicRoute Source Available License 1.0 (Source Available, NOT OSI Open Source; free for personal & internal enterprise use; commercial resale, paid bundling, paid distribution, closed-source derivatives & official impersonation prohibited without written authorization; see LICENSE)"
   license_transition: "From 2026-11-14 at commit 442dac3, the complete main-branch project, including previously written code, is offered under this License to the extent the copyright holder has the right to license it. This includes v1.32 without waiting for v1.33; Source Available revisions must be separately identified with their source commit and license. To the extent the copyright holder has the right to license them, the v1.32 source code and release artifacts currently re-offered by the official project are provided under the new license; from today (2026-11-14), use, modification or redistribution relying on this grant must comply with it. Rights already granted under historical MIT versions (including original v1.32, v1.31 and earlier) remain valid and are neither revoked nor restricted by this new offering. Third-party and non-relicensable code retain their original licenses (see third-party notices)."
 
