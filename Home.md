@@ -78,6 +78,6 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 
 [GitHub 源码仓库](https://github.com/kunkunkunQoQ/SonicRoute) · [下载最新正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · Microsoft Store ([Full](https://apps.microsoft.com/detail/9NQZGRTPM1NT) / [Lite](https://apps.microsoft.com/detail/9N37LQ8SMLF6)) · [反馈建议与问题](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [作者哔哩哔哩](https://b23.tv/TDqSAKM) · [爱发电赞助](https://afdian.com/a/koukou021)
 
-项目自 **2026-11-14**（提交 `442dac3`）起采用 [SonicRoute Source Available License 1.0](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE) 协议（Source Available，非 OSI 开源协议）：个人与组织内部使用免费，未经书面授权禁止商业转售、付费捆绑、付费分发、闭源衍生及冒充官方；历史 MIT 版本（包括原始 `v1.32`、`v1.31` 及更早版本）既有权利继续有效，第三方代码保留各自原协议（见 [第三方声明](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/packaging/AndroidLab/THIRD-PARTY-NOTICES.md)）。
+项目自 **2026-11-14**（提交 `442dac3`）起采用 [SonicRoute Source Available License 1.0](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE) 协议（Source Available，非 OSI 开源协议）：个人与组织内部使用免费，未经书面授权禁止商业转售、付费捆绑、付费分发、闭源衍生及冒充官方;第三方代码保留各自原协议（见 [第三方声明](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/packaging/AndroidLab/THIRD-PARTY-NOTICES.md)）。
 
 <div align="right"><sub><a href="AI" title="AI / LLM Context">🤖 AI Context</a></sub></div>
