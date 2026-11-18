@@ -7,9 +7,9 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 
 常用操作可自由组合成 [自动化规则](04-自动化规则)，并通过 `sr "规则名称或ID"` 从终端、脚本或硬件旋钮即时调用（[命令行说明](05-命令行执行规则)）。
 
-**当前正式版：[v1.32](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.32)** · 2026-11-14 发布
+**当前正式版：[v1.33](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.33)** · 2026-11-18 发布
 
-`Windows 10 2004+ / Windows 11` · `Full .NET 10（含手机集成）` / `Lite .NET 10` / `Legacy x64` / `ARM64（实验）` · 九种语言 · GPL-3.0-only（历史许可既有权利保留）
+`Windows 10 2004+ / Windows 11` · `Full .NET 10（含手机与 AirPlay 集成）` / `Lite .NET 10` / `Legacy x64` / `ARM64（实验）` · 九种语言 · GPL-3.0-only（历史许可既有权利保留）
 
 📥 [下载正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · Microsoft Store ([Full](https://apps.microsoft.com/detail/9NQZGRTPM1NT) / [Lite](https://apps.microsoft.com/detail/9N37LQ8SMLF6)) · [开始使用指南](01-使用指南) · [GitHub 源码](https://github.com/kunkunkunQoQ/SonicRoute)
 
@@ -32,7 +32,7 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 | **临时离开电脑、拿外卖或私密通话** | 按下 `Ctrl+Shift+N` 一键硬件级静音所有麦克风，屏幕 OSD 浮窗一眼确认是否闭麦 | [全局静音与快捷键](03-快捷键#default-hotkeys) |
 | **每次开游戏都要插拔耳机、改 Windows 设置** | 设定自动化规则：检测到游戏启动自动「切换耳机 + 设音量 40% + 启动语音」，退出自动切回音箱 | [自动化规则与配方库](04-自动化规则#recipe-book) |
 | **使用 Stream Deck 旋钮或脚本联动音频** | 无需启动额外常驻服务，从终端、AutoHotkey 或硬件按键执行 `sr "规则名"` 毫秒级联动 | [命令行与第三方联动](05-命令行执行规则) |
-| **手机声音接入电脑播放，或在电脑上操作手机应用** | Full 版连接 Android 手机（纯 C# 自研后端，无需外置 ADB/scrcpy），手机音乐/视频流转电脑耳机/音箱并支持跟随系统默认播放设备，快速面板显示源手机扬声器/蓝牙并保持接管，支持独立虚拟屏幕、整机主屏镜像、焦点门控手柄透传与多设备剪贴板双向同步 | [手机音频与虚拟屏指南](01-使用指南#phone-integration) |
+| **手机 / Apple 设备声音接入电脑，或在电脑上操作手机应用** | Full 版内置纯 C# Android 后端与自研 AirPlay 音画接收：支持 Android 扫码/配对码同卡配对与局域网 mDNS 已保存设备搜索、H.265/H.264 与声画解码器选择、独立虚拟屏/主屏镜像与前台门控手柄透传；同时支持局域网 AirPlay 音频/等比镜像并可转发至电脑或已连接 Android 扬声器/蓝牙 | [手机音频与虚拟屏指南](01-使用指南#phone-integration) |
 
 ---
 
@@ -63,14 +63,14 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 
 ---
 
-## 🚀 1.32 主要变化
+## 🚀 1.33 主要变化
 
-- 🧩 **Full 合入纯 C# 自研 Android 后端**：彻底移除内置 `adb.exe`、`scrcpy`、FFmpeg 与 SDL2 外部二进制，单文件显著瘦身（ARM64 同步去除外置 x64 辅助进程，仍为实验性）。
-- 🎮 **虚拟屏游戏手柄透传与附窗间距优化**：支持 XInput（最多 4 路）与 RawInput HID 手柄直通虚拟屏/主屏镜像窗口，严格以获焦且未最小化为门控防止卡键；速控面板旁手机附窗间距收窄至 `6` DIP。
-- 🔊 **手机系统输出自动跟随默认播放设备**：手机整机或应用音频设为「系统输出」时，Windows 切换默认播放设备后自动无感重建电脑端播放器，完整保留当前捕获与音量状态；退出整机接管自动恢复此前单应用接管会话。
-- 🛠️ **托盘长名称防重叠与按需闲时资源优化**：全版本修复托盘“系统默认播放”长名称子菜单重叠问题；实施图标限尺寸解码、8 秒闲置 OSD 释放、按窗体加载样式字典，以及 Full 版 ADB/音视频/目录缓存闲时回收。
+- 🍎 **自研 C# AirPlay 音频与屏幕镜像（仅 Full）**：支持局域网 PCM / ALAC / AAC-LC 与双声道无 SBR AAC-ELD 音频及 H.264 / 可选 H.265 等比镜像窗口（置顶 / `F11` 全屏、可选 4 位投屏码、曲名封面），快速面板支持切至电脑或已连接 Android 扬声器/蓝牙与拖拽流转（Apple 真机兼容性待实测验证）。
+- 🎞️ **H.265 (HEVC) 与声画解码器选择（仅 Full）**：Android 设备页「声音」「画面」新增解码器选择（自动 / `Concentus Opus` / Windows D3D11 或软件解码 / `H.265`）与可见设备页按需编码器缓存查询（Android 端 HEVC 启动失败在同一连接自动回退 H.264，含关键帧恢复与损坏帧跳过）；游戏手柄仅在当前获焦前台 Android 窗口生效。
+- 📱 **合并配对卡片、局域网 mDNS 搜索与配置恢复（仅 Full）**：左侧二维码（2 分钟自动换码、点击刷新）与右侧配对码/直接连接同卡不互阻；新增「搜索」按钮一次性 `_adb-tls-connect._tcp.local` 发现已保存无线设备；移除设备后保留可识别身份偏好，无线重连或 USB 显式恢复时自动还原。
+- ⚡ **双麦克风 OSD 开关、配置保护与全端轻量优化（全版本）**：主题页独立提供「所有麦克风静音时 OSD 常驻」与「默认录音设备静音时 OSD 常驻」；实验设置合并单行「配置文件管理」卡片；>20 行应用启用 WPF 容器虚拟化，合并 OSD 过渡并释放已解码 PNG 原始字节与退役 GPU 视频纹理；Full 移除关窗显式 GC 与非阻塞 LOH 压实交由运行时自然回收；新增 `config.json.bak` 原子保护与按需错误诊断日志，并支持 Store Full（[`9NQZGRTPM1NT`](https://apps.microsoft.com/detail/9NQZGRTPM1NT)）与 Lite（[`9N37LQ8SMLF6`](https://apps.microsoft.com/detail/9N37LQ8SMLF6)）独立打包（`GPL-3.0-only`，支持在设置页离线查看）。
 
-[查看 v1.32 完整更新日志](09-版本历史)
+[查看 v1.33 完整更新日志](09-版本历史#-更新日志--v133-正式版-2026-11-18)
 
 ---
 
