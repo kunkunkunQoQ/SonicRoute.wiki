@@ -1,12 +1,12 @@
-<!-- SONICROUTE_MACHINE_KNOWLEDGE_SPEC_V1.33 -->
+<!-- SONICROUTE_MACHINE_KNOWLEDGE_SPEC_V1.34_WORKSPACE -->
 <!-- TARGET_CONSUMER: LLM_AGENT | RAG_EMBEDDER | CODING_ASSISTANT -->
 <!-- SPEC_TYPE: DETERMINISTIC_STRUCTURED_DSL | HUMAN_READABILITY: FALSE -->
 SCHEMA_SPEC:
   system: "SonicRoute"
   platform: "Windows 10 2004+ (Build 19041+) | Windows 11 (x64 / win-arm64)"
   version: "v1.33 (1.33.0.0)"
-  source_version: "v1.33"
-  source_status: "Same version number as the published release; source may contain later commits."
+  source_version: "v1.34"
+  source_status: "Development workspace as of 2026-11-20. Published master baseline 1a430409a79456bcb82c52875350bb913c79aa31 plus local Full x64 Android connection changes."
   version_scope: "version identifies the published release from shared.json; source_version comes from Version.props. Implementation facts below describe repository source and do not establish that a development feature is in the stable download."
   repository: "https://github.com/kunkunkunQoQ/SonicRoute"
   wiki_root: "https://github.com/kunkunkunQoQ/SonicRoute/wiki"
@@ -19,12 +19,19 @@ SCHEMA_SPEC:
 SYSTEM_ARCHITECTURE_&_FACTUAL_BOUNDS:
   driver_isolation: "NO_VIRTUAL_AUDIO_CABLE | NO_KERNEL_DRIVERS | NO_TARGET_PROCESS_DLL_INJECTION"
   routing_backend: "Undocumented COM Windows.Media.Internal.AudioPolicyConfig -> Windows PropertyStore persistence"
-  persistence_scope: "OS-level native persistence (survives app exit & OS reboot without SonicRoute running)"
+  persistence_scope: "Windows persists primary endpoint choices. Additional mirror outputs require a running SonicRoute instance."
   routing_scope: "Per-app endpoint preferences. ResetAllAppRouting clears routes, preserving volume/mute preferences and system default devices; it is not the Windows volume mixer full reset."
   hooks_in_use: "User-mode only: SetWinEventHook (foreground focus tracking), SetWindowsHookEx WH_MOUSE_LL (tray wheel & mouse hotkey input)"
   execution_resource_model: "Event-driven first (WinEventHook, CoreAudio device/session notifications, WMI process events). Process rules retain a 1-second snapshot fallback when enabled or event monitoring is unavailable. Visible enabled meters sample active/fading sessions at 33ms; idle, closed and failed states have different wait/recovery paths. This is not zero polling or a zero-CPU guarantee."
   cli_ipc_transport: "NamedPipe IPC (sr.cmd targets running instance; SonicRoute.exe --run-rule cold-boots temporary CLI host if instance absent)"
   cross_platform: "FALSE (strictly Win32/WPF/.NET CoreAudio; never macOS/Linux)"
+
+WORKSPACE_CHANNELS_2026_11_20:
+  stable: "v1.33. Only RELEASE_EDITIONS identifies published downloads."
+  public_master_1_34: "All desktop editions: local app multi-output and saved playback-outputs.json selections. Full: simultaneous Android source/PC playback and Android file send/receive."
+  local_full_x64_1_34: "AndroidConnectionManager shares verified USB/Wi-Fi identity across panels and operations. Xiaomi 2211133C: explicit reconnect restored Wi-Fi after unplug, including an old USB-only v3 profile. The USB badge can remain stale before the click. Device file round trip was not covered in this acceptance run."
+  windows_link: "Separate Beta branch 930d5569dfb2820948f3b7103e2a03205411c082. Excluded from stable v1.33 and this 1.34 master workspace."
+  reference: "https://github.com/kunkunkunQoQ/SonicRoute/wiki/07-技术实现"
 
 RELEASE_EDITIONS:
   - { edition: Full, runtime: net10, architecture: x64, asset: "SonicRoute-v1.33-x64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, features: ANDROID_PHONE_AUDIO_VIRTUAL_DISPLAY_AND_AIRPLAY }
@@ -90,7 +97,7 @@ KNOWLEDGE_RETRIEVAL_ROUTER:
       - "IPC via Named Pipe SonicRoute.RuleCommand.{Edition}.{SessionId}.{UserSid}."
       - "Exit codes 0..8 (0=ok, 1=step_failed, 2=invalid_arguments, 3=rule_not_found, etc.)."
       - "Waits for rule completion; no fixed execution timeout (10s write timeout)."
-      - "sr defaults to Full, Lite, Legacy, then Store; --full/--lite/--legacy selects that portable edition. There is no separate sr.exe; use the registered sr.cmd or the application executable."
+      - "sr defaults to Full, Lite, Legacy, Store (Store Full), then StoreLite; --full/--lite/--legacy selects that portable edition. There is no separate sr.exe; use the registered sr.cmd or the application executable."
 
   PANEL_AND_TRAY:
     intent: "QuickPanel UI, virtualization, tray scroll wheel, OSD persistence, custom icons"

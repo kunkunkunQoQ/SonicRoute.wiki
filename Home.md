@@ -9,12 +9,14 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 
 **当前正式版：[v1.33](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.33)** · 2026-11-18 发布
 
+**1.34 开发版**已支持同一电脑应用同时输出到多个设备，Full 还增加了 Android 文件收发。11 月 20 日的本地 Full 测试包进一步改进了 USB 转 Wi-Fi 重连。[正式版与开发版对照](08-版本相关#version-channels) · [多设备播放操作](01-使用指南#multi-output)
+
 `Windows 10 2004+ / Windows 11` · `Full .NET 10（含手机与 AirPlay 集成）` / `Lite .NET 10` / `Legacy x64` / `ARM64（实验）` · 九种语言 · GPL-3.0-only（历史许可既有权利保留）
 
 📥 [下载正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · Microsoft Store ([Full](https://apps.microsoft.com/detail/9NQZGRTPM1NT) / [Lite](https://apps.microsoft.com/detail/9N37LQ8SMLF6)) · [开始使用指南](01-使用指南) · [GitHub 源码](https://github.com/kunkunkunQoQ/SonicRoute)
 
 > [!TIP]
-> **AI 快速总结与省 Token 排错**：使用 Cursor、Copilot、ChatGPT 或 Claude 等 AI 助手排查问题、分析架构或编写脚本时，推荐直接参考专用机器规范 [Wiki AI](AI)。该规范以高密度结构化 DSL 整理核心机制与排障决策树，避免大模型扫描冗长图文，大幅节省上下文 Token 开销并秒级定位根因。
+> 使用 AI 助手排查问题时，可提供 [Wiki AI 索引](AI)。其中列出了版本归属、源码位置和排查入口。
 
 ---
 
@@ -29,9 +31,9 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 | **游戏开黑，队友太吵或游戏声盖过语音** | 游戏独占耳机，语音软件走耳麦，音乐走音箱；单独滑动应用音量滑块调节，互不影响 | [应用独立分流教程](01-使用指南#scene-tutorials) |
 | **全屏玩游戏免切屏盲调与换轨** | 鼠标悬停在托盘图标上普通滚轮调音量，Shift+滚轮调系统音量，Alt+滚轮切应用设备，Alt+Shift+滚轮切系统默认设备；开启「托盘区域滚轮」后可在整个通知区盲操 | [托盘滚轮盲操指南](01-使用指南#tray-wheel) |
 | **接了多套音箱、耳机或显示器，想分别微调硬件音量** | 单击托盘呼出快速面板，点击展开箭头滑出全部输出设备面板，独立微调每个硬件端点的音量与静音 | [全部输出设备音量面板](01-使用指南#all-output-devices) |
-| **临时离开电脑、拿外卖或私密通话** | 按下 `Ctrl+Shift+N` 一键硬件级静音所有麦克风，屏幕 OSD 浮窗一眼确认是否闭麦 | [全局静音与快捷键](03-快捷键#default-hotkeys) |
+| **临时离开电脑、拿外卖或私密通话** | 按下 `Ctrl+Shift+N` 一次切换 Windows 录音端点的静音状态，屏幕 OSD 浮窗一眼确认是否闭麦 | [全局静音与快捷键](03-快捷键#default-hotkeys) |
 | **每次开游戏都要插拔耳机、改 Windows 设置** | 设定自动化规则：检测到游戏启动自动「切换耳机 + 设音量 40% + 启动语音」，退出自动切回音箱 | [自动化规则与配方库](04-自动化规则#recipe-book) |
-| **使用 Stream Deck 旋钮或脚本联动音频** | 无需启动额外常驻服务，从终端、AutoHotkey 或硬件按键执行 `sr "规则名"` 毫秒级联动 | [命令行与第三方联动](05-命令行执行规则) |
+| **使用 Stream Deck 旋钮或脚本联动音频** | 无需启动额外常驻服务，从终端、AutoHotkey 或硬件按键执行 `sr "规则名"` 调用已保存的规则 | [命令行与第三方联动](05-命令行执行规则) |
 | **手机 / Apple 设备声音接入电脑，或在电脑上操作手机应用** | Full 版内置纯 C# Android 后端与自研 AirPlay 音画接收：支持 Android 扫码/配对码同卡配对与局域网 mDNS 已保存设备搜索、H.265/H.264 与声画解码器选择、独立虚拟屏/主屏镜像与前台门控手柄透传；同时支持局域网 AirPlay 音频/等比镜像并可转发至电脑或已连接 Android 扬声器/蓝牙 | [手机音频与虚拟屏指南](01-使用指南#phone-integration) |
 
 ---
