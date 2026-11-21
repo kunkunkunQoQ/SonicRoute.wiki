@@ -6,7 +6,7 @@ SCHEMA_SPEC:
   platform: "Windows 10 2004+ (Build 19041+) | Windows 11 (x64 / win-arm64)"
   version: "v1.35 (1.35.0.0)"
   source_version: "v1.35"
-  source_status: "SonicRoute v1.35 release candidate source (master commit 40224d2)."
+  source_status: "Published stable v1.35 release (tag v1.35 at commit 40224d29069ffedbd97ab7172dcad4d3f891e8b5)."
   version_scope: "version identifies the published release from shared.json; source_version comes from Version.props. Implementation facts below describe repository source and do not establish that a development feature is in the stable download."
   repository: "https://github.com/kunkunkunQoQ/SonicRoute"
   wiki_root: "https://github.com/kunkunkunQoQ/SonicRoute/wiki"
@@ -27,7 +27,7 @@ SYSTEM_ARCHITECTURE_&_FACTUAL_BOUNDS:
   cross_platform: "FALSE (strictly Win32/WPF/.NET CoreAudio; never macOS/Linux)"
 
 RELEASE_CHANNELS_2026_11_21:
-  stable: "v1.35 (commit 40224d2; release candidate built & validated locally; GitHub release pending auth/publication). Only RELEASE_EDITIONS identifies published downloads."
+  stable: "v1.35 (released 2026-11-21 at tag 40224d2). Only RELEASE_EDITIONS identifies published downloads."
   v1_35_highlights: "All editions: unified QuickPanel optimistic switching for PC mic input & external/AirPlay rows, optimistic row output titles, SystemDevCombo concurrency/default rollback, non-blocking device hotkeys with 45ms/500ms OSD thresholds & 9-locale strings, explicit LocalAppOutputMirrors retention on native session moves. Full: CanChangeActiveOutputs across mode switches, output startup timing & virtual display latency preservation, multi-device clipboard cancellation & flag handle pre-allocation."
   v1_34_highlights: "All editions: per-app multi-output playback & playback-outputs.json restore, shared mouse hook across tray wheel & mouse hotkeys, touch hold-drag icons/automation reorder, language switch preserving automation drafts. Lite/Legacy: deferred UI/touch on tray start, embedded NAudio in Legacy EXE. Full: unified AndroidConnectionManager USB/Wi-Fi identity & dual-panel reconnect, Android file browse/send/receive, phone output aliases & multi-target restore, phone-only spare PC output isolation, clipboard/first-frame/AirPlay status sync."
   windows_link: "Separate Beta branch 930d5569dfb2820948f3b7103e2a03205411c082. Excluded from stable v1.35."
