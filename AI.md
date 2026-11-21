@@ -1,12 +1,12 @@
-<!-- SONICROUTE_MACHINE_KNOWLEDGE_SPEC_V1.34_WORKSPACE -->
+<!-- SONICROUTE_MACHINE_KNOWLEDGE_SPEC_V1.34 -->
 <!-- TARGET_CONSUMER: LLM_AGENT | RAG_EMBEDDER | CODING_ASSISTANT -->
 <!-- SPEC_TYPE: DETERMINISTIC_STRUCTURED_DSL | HUMAN_READABILITY: FALSE -->
 SCHEMA_SPEC:
   system: "SonicRoute"
   platform: "Windows 10 2004+ (Build 19041+) | Windows 11 (x64 / win-arm64)"
-  version: "v1.33 (1.33.0.0)"
+  version: "v1.34 (1.34.0.0)"
   source_version: "v1.34"
-  source_status: "Development workspace as of 2026-11-20. Published master baseline 1a430409a79456bcb82c52875350bb913c79aa31 plus local Full x64 Android connection changes."
+  source_status: "Published stable v1.34 release (tag v1.34 at commit e727d5466cd3f75783edafba5fb8bc129a753668; master HEAD 3b52b4c)."
   version_scope: "version identifies the published release from shared.json; source_version comes from Version.props. Implementation facts below describe repository source and do not establish that a development feature is in the stable download."
   repository: "https://github.com/kunkunkunQoQ/SonicRoute"
   wiki_root: "https://github.com/kunkunkunQoQ/SonicRoute/wiki"
@@ -26,19 +26,18 @@ SYSTEM_ARCHITECTURE_&_FACTUAL_BOUNDS:
   cli_ipc_transport: "NamedPipe IPC (sr.cmd targets running instance; SonicRoute.exe --run-rule cold-boots temporary CLI host if instance absent)"
   cross_platform: "FALSE (strictly Win32/WPF/.NET CoreAudio; never macOS/Linux)"
 
-WORKSPACE_CHANNELS_2026_11_20:
-  stable: "v1.33. Only RELEASE_EDITIONS identifies published downloads."
-  public_master_1_34: "All desktop editions: local app multi-output and saved playback-outputs.json selections. Full: simultaneous Android source/PC playback and Android file send/receive."
-  local_full_x64_1_34: "AndroidConnectionManager shares verified USB/Wi-Fi identity across panels and operations. Xiaomi 2211133C: explicit reconnect restored Wi-Fi after unplug, including an old USB-only v3 profile. The USB badge can remain stale before the click. Device file round trip was not covered in this acceptance run."
-  windows_link: "Separate Beta branch 930d5569dfb2820948f3b7103e2a03205411c082. Excluded from stable v1.33 and this 1.34 master workspace."
+RELEASE_CHANNELS_2026_11_21:
+  stable: "v1.34 (released 2026-11-21 at tag e727d54). Only RELEASE_EDITIONS identifies published downloads."
+  v1_34_highlights: "All editions: per-app multi-output playback & playback-outputs.json restore, shared mouse hook across tray wheel & mouse hotkeys, touch hold-drag icons/automation reorder, language switch preserving automation drafts. Lite/Legacy: deferred UI/touch on tray start, embedded NAudio in Legacy EXE. Full: unified AndroidConnectionManager USB/Wi-Fi identity & dual-panel reconnect, Android file browse/send/receive, phone output aliases & multi-target restore, phone-only spare PC output isolation, clipboard/first-frame/AirPlay status sync."
+  windows_link: "Separate Beta branch 930d5569dfb2820948f3b7103e2a03205411c082. Excluded from stable v1.34."
   reference: "https://github.com/kunkunkunQoQ/SonicRoute/wiki/07-技术实现"
 
 RELEASE_EDITIONS:
-  - { edition: Full, runtime: net10, architecture: x64, asset: "SonicRoute-v1.33-x64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, features: ANDROID_PHONE_AUDIO_VIRTUAL_DISPLAY_AND_AIRPLAY }
-  - { edition: Full, runtime: net10, architecture: arm64, release: "v1.33", asset: "SonicRoute-v1.33-arm64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, status: EXPERIMENTAL, features: ANDROID_PHONE_AUDIO_VIRTUAL_DISPLAY_AND_AIRPLAY }
-  - { edition: Lite, runtime: net10, architecture: x64, asset: "SonicRoute-v1.33-Lite-x64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE }
-  - { edition: Legacy, runtime: net48, architecture: x64, asset: "SonicRoute-v1.33-Legacy-x64.zip", deployment: MULTIFILE_ZIP }
-  - { edition: Lite, runtime: net10, architecture: arm64, release: "v1.33", asset: "SonicRoute-v1.33-Lite-arm64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, status: EXPERIMENTAL }
+  - { edition: Full, runtime: net10, architecture: x64, asset: "SonicRoute-v1.34-x64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, features: ANDROID_PHONE_AUDIO_VIRTUAL_DISPLAY_FILE_TRANSFER_AND_AIRPLAY }
+  - { edition: Full, runtime: net10, architecture: arm64, release: "v1.34", asset: "SonicRoute-v1.34-arm64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, status: EXPERIMENTAL, features: ANDROID_PHONE_AUDIO_VIRTUAL_DISPLAY_FILE_TRANSFER_AND_AIRPLAY }
+  - { edition: Lite, runtime: net10, architecture: x64, asset: "SonicRoute-v1.34-Lite-x64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE }
+  - { edition: Legacy, runtime: net48, architecture: x64, asset: "SonicRoute-v1.34-Legacy-x64.zip", deployment: MULTIFILE_ZIP }
+  - { edition: Lite, runtime: net10, architecture: arm64, release: "v1.34", asset: "SonicRoute-v1.34-Lite-arm64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, status: EXPERIMENTAL }
   - { edition: Store, runtime: net10, architecture: x64, deployment: MSIX_WITH_FRAMEWORK_DEPENDENT_FULL_OR_LITE_EXE, features: "Full(9NQZGRTPM1NT): ANDROID_PHONE_AUDIO_VIRTUAL_DISPLAY_AND_AIRPLAY | Lite(9N37LQ8SMLF6): PC_AUDIO_ONLY", updates: MICROSOFT_STORE }
   - { edition: Lite, runtime: net8, architecture: x64, asset: "SonicRoute-v1.29-Lite-NET8-x64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, status: DISCONTINUED }
   - { edition: Lite, runtime: net8, architecture: arm64, asset: "SonicRoute-v1.29-Lite-NET8-arm64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, status: DISCONTINUED }
@@ -229,12 +228,13 @@ KNOWLEDGE_RETRIEVAL_ROUTER:
       - "Optional execution history: ExecutionHistory/{CommandEdition}, only when experimental mode and execution history are enabled. SONICROUTE_DATA_DIRECTORY can override the root with an absolute path for isolated tooling."
 
   VERSION_ARCHIVE_AND_CHANGELOG:
-    intent: "Release history, changelog, v1.33 and v1.32 upgrade notes"
-    keywords: ["changelog", "history", "version", "update", "v1.33", "v1.32", "v1.31", "v1.30", "v1.25", "v1.24", "更新日志", "版本历史"]
+    intent: "Release history, changelog, v1.34, v1.33 and v1.32 upgrade notes"
+    keywords: ["changelog", "history", "version", "update", "v1.34", "v1.33", "v1.32", "v1.31", "v1.30", "v1.25", "v1.24", "更新日志", "版本历史"]
     wiki: "09-版本历史.md"
-    source: ["docs/release-v1.33.md", "docs/release-v1.32.md", "docs/release-v1.31.md", "docs/release-v1.30.md"]
-    symbols: ["v1.33", "v1.32", "v1.31", "v1.30"]
+    source: ["docs/release-v1.34.md", "docs/release-v1.33.md", "docs/release-v1.32.md", "docs/release-v1.31.md", "docs/release-v1.30.md"]
+    symbols: ["v1.34", "v1.33", "v1.32", "v1.31", "v1.30"]
     facts:
+      - "v1.34: All editions add QuickPanel Ctrl/Shift per-app multi-output playback & playback-outputs.json restore (process-tree loopback shared across local mirrors, cleared on single-output select), shared mouse hook between tray wheel & mouse hotkeys, 500ms touch hold-drag for app icons & automation reorder, and language-switch draft/delay preservation in open automation editors; Lite/Legacy defer UI/touch loading on tray-only start and Legacy embeds NAudio assemblies in EXE; Full unifies AndroidConnectionManager USB/Wi-Fi identity, dual-panel status sync & Refresh/Reconnect recovery, adds Android multi-file send & directory browse/receive (separate receive folders, cancellable), follows media route for Phone Current Output with saved custom aliases & multi-target restore, isolates phone-only playback via spare PC output before conditional source-speaker mute fallback, and fixes clipboard recovery, first-frame display from background/tray start, and AirPlay dual-surface status sync."
       - "v1.33: Full adds self-built C# AirPlay audio (PCM/ALAC/AAC-LC/stereo 44.1·48kHz non-SBR AAC-ELD) & H.264/HEVC mirror (topmost, F11/Esc fullscreen, optional 4-digit PIN, metadata/artwork, quick-panel routing/drag to PC or connected Android speaker/Bluetooth), Android H.265 with same-connection H.264 fallback/keyframe wait/corrupt-frame skip, audio/video decoder selection & visible device-page encoder cache, combined QR/code pairing card + one-shot _adb-tls-connect._tcp.local mDNS saved wireless discovery with candidate port verification (550ms budget, up to 4 addresses per saved device, active wireless ADB priority, stale port filtering, manual draft-preserving fallback), unified reconnect/refresh recovery across Settings Reconnect, Quick Phone Panel Refresh, and Apps Sidebar Refresh (identity probe first, on-demand mDNS+TCP recovery updating address only after identity verification, ignoring stale switch/remove results, cancelling on quick-panel hide/device switch), removed-device identity restore & USB explicit restore, parallel Android speaker handoff, foreground-focused non-minimized gamepad gating, and SIMD PCM16; all editions add dual independent mic OSD persistence toggles, single-row Config Management card, >20 row QuickPanel virtualization, OSD coalescing/frame caps, ImageDataStream & retired texture cleanup, Full removal of explicit shutdown GC and nonblocking LOH compaction in favor of natural runtime GC + 1500ms idle trim, config.json.bak/corrupt protection, mouse modifier arbitration, error-triggered diagnostics.log, independent Store Lite MSIX packaging, and GPL-3.0-only with offline viewer."
       - "v1.32: Full merges the pure C# Android backend (DirectAdbTransport/WinUsbAdbTransport/Spake25519/SspiPairingTls, MediaFoundation H.264/D3D11/Win32 NativeVideoWindow, and self-written Android server) removing external adb.exe, scrcpy, FFmpeg, and SDL2 binaries, adds focus-gated XInput/RawInput HID gamepad passthrough (up to 4 slots) to virtual displays, tightens the phone companion panel gap from 12 to 6 DIP, adds automatic Windows default playback device following for phone System Output, commits six C# pipeline fixes and SmartVolume curve tuning, and pools ADB/media/catalog caches with idle LOH compaction; across all editions (Full/Lite/Legacy), fixes tray long-name submenu overlap and adds bounded icon decode, 8s idle OSD release, and per-window theme dictionary loading."
       - "v1.31: Full restores aspect-preserving display0 main-display screen mirror with shared phone icon assets and GPU D3D11 rendering, adds per-device bidirectional text clipboard sync (64KiB cap, loop suppression), introduces friendly localized encoder labels with Android 29+ hardware detection and offline vendor fallback, adds 24/32/50 Mbps presets and a 120 fps limit option, uses 20ms PCM blocks and a bounded AudioTrack startup threshold, completes nine-language localization (838 keys) and fixes settings page crash on read-only binding; Lite/Legacy remain PC-only without phone modules."
