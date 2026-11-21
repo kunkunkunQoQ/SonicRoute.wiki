@@ -15,6 +15,16 @@ SonicRoute 是常驻托盘的 Windows 音频工具。让音乐走音箱、游戏
 
 📥 [下载正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest) · Microsoft Store ([Full](https://apps.microsoft.com/detail/9NQZGRTPM1NT) / [Lite](https://apps.microsoft.com/detail/9N37LQ8SMLF6)) · [开始使用指南](01-使用指南) · [GitHub 源码](https://github.com/kunkunkunQoQ/SonicRoute)
 
+<details>
+<summary><sub>🖼️ <b>展开预览界面演示</b>（手机音频拖拽分流动图 · 快速面板 · 手机互联管理）</sub></summary>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/kunkunkunQoQ/SonicRoute/master/docs/images/phone-audio-drag-demo.gif"><img src="https://raw.githubusercontent.com/kunkunkunQoQ/SonicRoute/master/docs/images/phone-audio-drag-demo.gif" width="420" align="top" alt="SonicRoute 实时演示：将手机应用音频拖入电脑快速面板并切换输出设备"></a>
+  <a href="https://raw.githubusercontent.com/kunkunkunQoQ/SonicRoute/master/docs/images/phone-management.png"><img src="https://raw.githubusercontent.com/kunkunkunQoQ/SonicRoute/master/docs/images/phone-management.png" width="420" align="top" alt="SonicRoute 手机互联管理界面"></a>
+</p>
+
+</details>
+
 > [!TIP]
 > 使用 AI 助手排查问题时，可提供 [Wiki AI 索引](AI)。其中列出了版本归属、源码位置和排查入口。
 
