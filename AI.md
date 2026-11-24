@@ -1,12 +1,12 @@
-<!-- SONICROUTE_MACHINE_KNOWLEDGE_SPEC_V1.35 -->
+<!-- SONICROUTE_MACHINE_KNOWLEDGE_SPEC_V1.36 -->
 <!-- TARGET_CONSUMER: LLM_AGENT | RAG_EMBEDDER | CODING_ASSISTANT -->
 <!-- SPEC_TYPE: DETERMINISTIC_STRUCTURED_DSL | HUMAN_READABILITY: FALSE -->
 SCHEMA_SPEC:
   system: "SonicRoute"
   platform: "Windows 10 2004+ (Build 19041+) | Windows 11 (x64 / win-arm64)"
-  version: "v1.35 (1.35.0.0)"
-  source_version: "v1.35"
-  source_status: "Published stable v1.35 release (tag v1.35 at commit 40224d29069ffedbd97ab7172dcad4d3f891e8b5)."
+  version: "v1.36 (1.36.0.0)"
+  source_version: "v1.36"
+  source_status: "SonicRoute v1.36 release candidate source (master commit 4b8c36d)."
   version_scope: "version identifies the published release from shared.json; source_version comes from Version.props. Implementation facts below describe repository source and do not establish that a development feature is in the stable download."
   repository: "https://github.com/kunkunkunQoQ/SonicRoute"
   wiki_root: "https://github.com/kunkunkunQoQ/SonicRoute/wiki"
@@ -26,19 +26,20 @@ SYSTEM_ARCHITECTURE_&_FACTUAL_BOUNDS:
   cli_ipc_transport: "NamedPipe IPC (sr.cmd targets running instance; SonicRoute.exe --run-rule cold-boots temporary CLI host if instance absent)"
   cross_platform: "FALSE (strictly Win32/WPF/.NET CoreAudio; never macOS/Linux)"
 
-RELEASE_CHANNELS_2026_11_21:
-  stable: "v1.35 (released 2026-11-21 at tag 40224d2). Only RELEASE_EDITIONS identifies published downloads."
+RELEASE_CHANNELS_2026_11_24:
+  stable: "v1.36 (commit 4b8c36d; release candidate & Store Lite MSIX built and validated locally; GitHub release pending auth/publication). Only RELEASE_EDITIONS identifies published downloads."
+  v1_36_highlights: "All editions: Shift-click keeps selections + adds contiguous range, Ctrl+Shift-click switches Windows native routing endpoint, DevButtonActive vs DevButtonMirror adaptive styles, collapsible persisted main sidebar + narrower Apps secondary sidebar with full multi-output/optimistic parity, AudioDeviceNotificationHub, CoalescedVolumeWriter, idle main-window reclaim, AtomicFile backups, 13 unused symbols/resources removed, Store explicit AUMID taskbar identity. Full: AirPlay simultaneous multi-device output, Android uncompressed Raw PCM + 3 audio latency modes (Ultra-low, Balanced, Stable), Android 11+ playback capture compatibility, wireless AdaptiveBitrateController + MediaFoundation sample pool/ComLease/2-span decode, cached ADB helper JAR, Store Full AirPlay firewall rules."
   v1_35_highlights: "All editions: unified QuickPanel optimistic switching for PC mic input & external/AirPlay rows, optimistic row output titles, SystemDevCombo concurrency/default rollback, non-blocking device hotkeys with 45ms/500ms OSD thresholds & 9-locale strings, explicit LocalAppOutputMirrors retention on native session moves. Full: CanChangeActiveOutputs across mode switches, output startup timing & virtual display latency preservation, multi-device clipboard cancellation & flag handle pre-allocation."
   v1_34_highlights: "All editions: per-app multi-output playback & playback-outputs.json restore, shared mouse hook across tray wheel & mouse hotkeys, touch hold-drag icons/automation reorder, language switch preserving automation drafts. Lite/Legacy: deferred UI/touch on tray start, embedded NAudio in Legacy EXE. Full: unified AndroidConnectionManager USB/Wi-Fi identity & dual-panel reconnect, Android file browse/send/receive, phone output aliases & multi-target restore, phone-only spare PC output isolation, clipboard/first-frame/AirPlay status sync."
-  windows_link: "Separate Beta branch 930d5569dfb2820948f3b7103e2a03205411c082. Excluded from stable v1.35."
+  windows_link: "Separate Beta branch 930d5569dfb2820948f3b7103e2a03205411c082. Excluded from stable v1.36."
   reference: "https://github.com/kunkunkunQoQ/SonicRoute/wiki/07-技术实现"
 
 RELEASE_EDITIONS:
-  - { edition: Full, runtime: net10, architecture: x64, asset: "SonicRoute-v1.35-x64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, features: ANDROID_PHONE_AUDIO_VIRTUAL_DISPLAY_FILE_TRANSFER_AND_AIRPLAY }
-  - { edition: Full, runtime: net10, architecture: arm64, release: "v1.35", asset: "SonicRoute-v1.35-arm64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, status: EXPERIMENTAL, features: ANDROID_PHONE_AUDIO_VIRTUAL_DISPLAY_FILE_TRANSFER_AND_AIRPLAY }
-  - { edition: Lite, runtime: net10, architecture: x64, asset: "SonicRoute-v1.35-Lite-x64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE }
-  - { edition: Legacy, runtime: net48, architecture: x64, asset: "SonicRoute-v1.35-Legacy-x64.zip", deployment: MULTIFILE_ZIP }
-  - { edition: Lite, runtime: net10, architecture: arm64, release: "v1.35", asset: "SonicRoute-v1.35-Lite-arm64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, status: EXPERIMENTAL }
+  - { edition: Full, runtime: net10, architecture: x64, asset: "SonicRoute-v1.36-x64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, features: ANDROID_PHONE_AUDIO_VIRTUAL_DISPLAY_FILE_TRANSFER_AND_AIRPLAY }
+  - { edition: Full, runtime: net10, architecture: arm64, release: "v1.36", asset: "SonicRoute-v1.36-arm64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, status: EXPERIMENTAL, features: ANDROID_PHONE_AUDIO_VIRTUAL_DISPLAY_FILE_TRANSFER_AND_AIRPLAY }
+  - { edition: Lite, runtime: net10, architecture: x64, asset: "SonicRoute-v1.36-Lite-x64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE }
+  - { edition: Legacy, runtime: net48, architecture: x64, asset: "SonicRoute-v1.36-Legacy-x64.zip", deployment: MULTIFILE_ZIP }
+  - { edition: Lite, runtime: net10, architecture: arm64, release: "v1.36", asset: "SonicRoute-v1.36-Lite-arm64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, status: EXPERIMENTAL }
   - { edition: Store, runtime: net10, architecture: x64, deployment: MSIX_WITH_FRAMEWORK_DEPENDENT_FULL_OR_LITE_EXE, features: "Full(9NQZGRTPM1NT): ANDROID_PHONE_AUDIO_VIRTUAL_DISPLAY_AND_AIRPLAY | Lite(9N37LQ8SMLF6): PC_AUDIO_ONLY", updates: MICROSOFT_STORE }
   - { edition: Lite, runtime: net8, architecture: x64, asset: "SonicRoute-v1.29-Lite-NET8-x64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, status: DISCONTINUED }
   - { edition: Lite, runtime: net8, architecture: arm64, asset: "SonicRoute-v1.29-Lite-NET8-arm64.exe", deployment: FRAMEWORK_DEPENDENT_SINGLE_EXE, status: DISCONTINUED }
@@ -229,12 +230,13 @@ KNOWLEDGE_RETRIEVAL_ROUTER:
       - "Optional execution history: ExecutionHistory/{CommandEdition}, only when experimental mode and execution history are enabled. SONICROUTE_DATA_DIRECTORY can override the root with an absolute path for isolated tooling."
 
   VERSION_ARCHIVE_AND_CHANGELOG:
-    intent: "Release history, changelog, v1.35, v1.34, v1.33 and v1.32 upgrade notes"
-    keywords: ["changelog", "history", "version", "update", "v1.35", "v1.34", "v1.33", "v1.32", "v1.31", "v1.30", "v1.25", "v1.24", "更新日志", "版本历史"]
+    intent: "Release history, changelog, v1.36, v1.35, v1.34, v1.33 and v1.32 upgrade notes"
+    keywords: ["changelog", "history", "version", "update", "v1.36", "v1.35", "v1.34", "v1.33", "v1.32", "v1.31", "v1.30", "v1.25", "v1.24", "更新日志", "版本历史"]
     wiki: "09-版本历史.md"
-    source: ["docs/release-v1.35.md", "docs/release-v1.34.md", "docs/release-v1.33.md", "docs/release-v1.32.md", "docs/release-v1.31.md", "docs/release-v1.30.md"]
-    symbols: ["v1.35", "v1.34", "v1.33", "v1.32", "v1.31", "v1.30"]
+    source: ["docs/release-v1.36.md", "docs/release-v1.35.md", "docs/release-v1.34.md", "docs/release-v1.33.md", "docs/release-v1.32.md", "docs/release-v1.31.md", "docs/release-v1.30.md"]
+    symbols: ["v1.36", "v1.35", "v1.34", "v1.33", "v1.32", "v1.31", "v1.30"]
     facts:
+      - "v1.36: All editions remap QuickPanel multi-output modifiers (Shift-click preserves existing selections including hidden selected outputs while adding a contiguous range; Ctrl+Shift-click selects or switches the Windows native routing endpoint including SystemDefault rebinding), differentiate DevButtonActive vs DevButtonMirror adaptive button styles, add a collapsible persisted main sidebar and narrower Apps secondary sidebar with full multi-output/optimistic parity and cross-window sync, add AudioDeviceNotificationHub and CoalescedVolumeWriter, refine idle main-window reclamation and AtomicFile backups, remove 13 audited unused symbols/resources, and preserve Store taskbar AppUserModelID on startup. Full adds AirPlay simultaneous multi-device output, Android uncompressed Raw PCM transport and 3 audio latency modes (Ultra-low, Balanced, Stable), broader Android ROM playback capture compatibility (Android 11+ requirement notice), wireless event-driven AdaptiveBitrateController with smoothed downshifts and sync-frame recovery, MediaFoundation input sample pool/ComLease/2-span decode/FPS clamping, cached ADB helper JAR with shared USB hook, and Store Full AirPlay inbound firewall rules (UDP 5353/319-320, TCP+UDP 47120-47183) with AirPlayListenerPorts."
       - "v1.35: All editions unify QuickPanel optimistic switching for PC microphone inputs (eCapture, single-select independent of playback) and single-output external/AirPlay rows without disabling buttons, update row output names optimistically across PC/Android/AirPlay (preserving default suffix on PC default rows), harden SystemDevCombo rollback/concurrency, run device-switching hotkeys via a non-blocking queue with 45ms fast-completion / 500ms minimum-pending OSD thresholds and 9-locale switching strings, and keep explicitly selected LocalAppOutputMirrors intact when native sessions move between selected endpoints. Full preserves CanChangeActiveOutputs across mode switches, instruments output startup phases without slowing virtual display input, cancels a disabled source phone's in-flight desktop clipboard write while keeping other devices active, and pre-allocates Remote/Cloud clipboard flags before EmptyClipboard."
       - "v1.34: All editions add QuickPanel Ctrl/Shift per-app multi-output playback & playback-outputs.json restore (process-tree loopback shared across local mirrors, cleared on single-output select), shared mouse hook between tray wheel & mouse hotkeys, 500ms touch hold-drag for app icons & automation reorder, and language-switch draft/delay preservation in open automation editors; Lite/Legacy defer UI/touch loading on tray-only start and Legacy embeds NAudio assemblies in EXE; Full unifies AndroidConnectionManager USB/Wi-Fi identity, dual-panel status sync & Refresh/Reconnect recovery, adds Android multi-file send & directory browse/receive (separate receive folders, cancellable), follows media route for Phone Current Output with saved custom aliases & multi-target restore, isolates phone-only playback via spare PC output before conditional source-speaker mute fallback, and fixes clipboard recovery, first-frame display from background/tray start, and AirPlay dual-surface status sync."
       - "v1.33: Full adds self-built C# AirPlay audio (PCM/ALAC/AAC-LC/stereo 44.1·48kHz non-SBR AAC-ELD) & H.264/HEVC mirror (topmost, F11/Esc fullscreen, optional 4-digit PIN, metadata/artwork, quick-panel routing/drag to PC or connected Android speaker/Bluetooth), Android H.265 with same-connection H.264 fallback/keyframe wait/corrupt-frame skip, audio/video decoder selection & visible device-page encoder cache, combined QR/code pairing card + one-shot _adb-tls-connect._tcp.local mDNS saved wireless discovery with candidate port verification (550ms budget, up to 4 addresses per saved device, active wireless ADB priority, stale port filtering, manual draft-preserving fallback), unified reconnect/refresh recovery across Settings Reconnect, Quick Phone Panel Refresh, and Apps Sidebar Refresh (identity probe first, on-demand mDNS+TCP recovery updating address only after identity verification, ignoring stale switch/remove results, cancelling on quick-panel hide/device switch), removed-device identity restore & USB explicit restore, parallel Android speaker handoff, foreground-focused non-minimized gamepad gating, and SIMD PCM16; all editions add dual independent mic OSD persistence toggles, single-row Config Management card, >20 row QuickPanel virtualization, OSD coalescing/frame caps, ImageDataStream & retired texture cleanup, Full removal of explicit shutdown GC and nonblocking LOH compaction in favor of natural runtime GC + 1500ms idle trim, config.json.bak/corrupt protection, mouse modifier arbitration, error-triggered diagnostics.log, independent Store Lite MSIX packaging, and GPL-3.0-only with offline viewer."
