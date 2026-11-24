@@ -6,7 +6,7 @@ SCHEMA_SPEC:
   platform: "Windows 10 2004+ (Build 19041+) | Windows 11 (x64 / win-arm64)"
   version: "v1.36 (1.36.0.0)"
   source_version: "v1.36"
-  source_status: "SonicRoute v1.36 release candidate source (master commit 4b8c36d)."
+  source_status: "Published stable v1.36 release (tag v1.36 at commit 3d9f9e1083b228f666e30d97e3c8edfce5e6654a)."
   version_scope: "version identifies the published release from shared.json; source_version comes from Version.props. Implementation facts below describe repository source and do not establish that a development feature is in the stable download."
   repository: "https://github.com/kunkunkunQoQ/SonicRoute"
   wiki_root: "https://github.com/kunkunkunQoQ/SonicRoute/wiki"
@@ -27,7 +27,7 @@ SYSTEM_ARCHITECTURE_&_FACTUAL_BOUNDS:
   cross_platform: "FALSE (strictly Win32/WPF/.NET CoreAudio; never macOS/Linux)"
 
 RELEASE_CHANNELS_2026_11_24:
-  stable: "v1.36 (commit 4b8c36d; release candidate & Store Lite MSIX built and validated locally; GitHub release pending auth/publication). Only RELEASE_EDITIONS identifies published downloads."
+  stable: "v1.36 (released 2026-11-24 at tag 3d9f9e1). Only RELEASE_EDITIONS identifies published downloads."
   v1_36_highlights: "All editions: Shift-click keeps selections + adds contiguous range, Ctrl+Shift-click switches Windows native routing endpoint, DevButtonActive vs DevButtonMirror adaptive styles, collapsible persisted main sidebar + narrower Apps secondary sidebar with full multi-output/optimistic parity, AudioDeviceNotificationHub, CoalescedVolumeWriter, idle main-window reclaim, AtomicFile backups, 13 unused symbols/resources removed, Store explicit AUMID taskbar identity. Full: AirPlay simultaneous multi-device output, Android uncompressed Raw PCM + 3 audio latency modes (Ultra-low, Balanced, Stable), Android 11+ playback capture compatibility, wireless AdaptiveBitrateController + MediaFoundation sample pool/ComLease/2-span decode, cached ADB helper JAR, Store Full AirPlay firewall rules."
   v1_35_highlights: "All editions: unified QuickPanel optimistic switching for PC mic input & external/AirPlay rows, optimistic row output titles, SystemDevCombo concurrency/default rollback, non-blocking device hotkeys with 45ms/500ms OSD thresholds & 9-locale strings, explicit LocalAppOutputMirrors retention on native session moves. Full: CanChangeActiveOutputs across mode switches, output startup timing & virtual display latency preservation, multi-device clipboard cancellation & flag handle pre-allocation."
   v1_34_highlights: "All editions: per-app multi-output playback & playback-outputs.json restore, shared mouse hook across tray wheel & mouse hotkeys, touch hold-drag icons/automation reorder, language switch preserving automation drafts. Lite/Legacy: deferred UI/touch on tray start, embedded NAudio in Legacy EXE. Full: unified AndroidConnectionManager USB/Wi-Fi identity & dual-panel reconnect, Android file browse/send/receive, phone output aliases & multi-target restore, phone-only spare PC output isolation, clipboard/first-frame/AirPlay status sync."
