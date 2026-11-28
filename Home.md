@@ -13,6 +13,8 @@
 
 ![SonicRoute 2.00 应用画布，一条实线连接系统默认播放设备，两条虚线连接额外输出。](https://raw.githubusercontent.com/wiki/kunkunkunQoQ/SonicRoute/images/routing-canvas-v2.00.png)
 
+也可以在快速面板里展开电脑应用的行。耳机继续作为主输出时，按住 `Ctrl` 单击音箱即可添加捕获转发，再按住 `Ctrl` 单击音箱即可取消。转发要求 Windows 内部版本 20348 或更高。要为本机应用选择麦克风，请在「设置 → 杂项」打开「麦克风选项」和「在快速面板显示麦克风」，再从应用展开行的「录音」中选择设备。[快速面板的播放和录音设置](01-使用指南#quick-panel-capture)
+
 ## 按需要查找
 
 | 我想做什么 | 从这里开始 |
@@ -28,8 +30,10 @@
 
 ## 版本与项目资料
 
-**Full** 集成本机音频、Android 和 AirPlay。**Lite** 适合只管理电脑声音的用户。两者均有 x64 和 ARM64（实验）单文件版。[2.00 版本变化及历代记录](09-版本历史#v200) · [技术实现](07-技术实现) · [AI 文档索引](AI)
+**Full** 集成本机音频、Android 和 AirPlay。**Lite** 适合只管理电脑声音的用户。两者均有 x64 和 ARM64（实验）单文件版。[2.00「全新开始」与历代版本记录](09-版本历史#v200) · [技术实现](07-技术实现) · [AI 文档索引](AI)
 
 GitHub 便携版与 Microsoft Store 各自分发更新，下载时可在相应页面查看版本和文件。[GitHub Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases) · [Microsoft Store Full](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [Microsoft Store Lite](https://apps.microsoft.com/detail/9N37LQ8SMLF6)
+
+**Android App** 与 Windows Full 配对。当前可下载源码 ZIP，安装 APK 可按官方说明自行构建。以后提供的 APK 会列在安卓发行页。[Android App 下载页](https://github.com/kunkunkunQoQ/SonicRoute-App/releases) · [当前安装方式](https://github.com/kunkunkunQoQ/SonicRoute-App/blob/main/README.md#install)
 
 项目采用 GPL-3.0-only，历史版本已授予的许可继续有效。第三方组件按各自许可分发。[源码](https://github.com/kunkunkunQoQ/SonicRoute) · [许可与历史授权说明](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/docs/LICENSING.md) · [问题反馈](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [作者哔哩哔哩](https://b23.tv/TDqSAKM) · [爱发电](https://afdian.com/a/koukou021)
