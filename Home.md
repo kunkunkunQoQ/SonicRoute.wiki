@@ -17,7 +17,7 @@
 
 | 我想做什么 | 从这里开始 |
 | --- | --- |
-| 选择 Full、Lite 或 Legacy，或从 1.36 升级 | [下载、运行要求和升级](08-版本相关#version-channels) |
+| 选择 Full 或 Lite，或从 1.36 升级 | [下载、运行要求和升级](08-版本相关#version-channels) |
 | 临时切换耳机、调整某个应用或整台设备的音量 | [快速面板和托盘滚轮](01-使用指南#tray-wheel) · [全部输出设备的音量](01-使用指南#all-output-devices) |
 | 边玩游戏边调整声音，或一键静音麦克风 | [默认快捷键和自定义按键](03-快捷键#default-hotkeys) |
 | 游戏启动时自动切换输出，或用外设执行一组操作 | [自动化规则与配方](04-自动化规则#recipe-book) · [用 `sr` 从命令行执行规则](05-命令行执行规则) |
@@ -28,7 +28,7 @@
 
 ## 版本与项目资料
 
-**Full** 集成本机音频、Android 和 AirPlay。**Lite** 适合只管理电脑声音的用户。两者均有 x64 和 ARM64（实验）单文件版。**Legacy** 是使用 .NET Framework 4.8 的 x64 兼容版，完整解压 ZIP 后运行，使用经典界面。[2.00 版本变化及历代记录](09-版本历史#v200) · [技术实现](07-技术实现) · [AI 文档索引](AI)
+**Full** 集成本机音频、Android 和 AirPlay。**Lite** 适合只管理电脑声音的用户。两者均有 x64 和 ARM64（实验）单文件版。[2.00 版本变化及历代记录](09-版本历史#v200) · [技术实现](07-技术实现) · [AI 文档索引](AI)
 
 GitHub 便携版与 Microsoft Store 各自分发更新，下载时可在相应页面查看版本和文件。[GitHub Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases) · [Microsoft Store Full](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [Microsoft Store Lite](https://apps.microsoft.com/detail/9N37LQ8SMLF6)
 

@@ -30,12 +30,6 @@ RELEASE_EDITIONS:
     runtime: ".NET 10 included"
     ui: Win32 / Direct2D / DirectWrite
     features: [pc_audio, routing_canvas, automation]
-  Legacy:
-    architectures: [x64]
-    deployment: extract_entire_zip
-    runtime: ".NET Framework 4.8"
-    ui: WPF
-    features: [pc_audio, automation]
   arm64_hardware_status: experimental
   portable_update_selection: [edition, runtime, architecture]
   store_update_provider: Microsoft Store
@@ -105,7 +99,7 @@ DATA_PATHS:
 CLI_AND_SHORT_COMMAND_SPEC:
   selectors: [rule_name, rule_id]
   running_instance: 'sr "selector"'
-  specific_portable_edition: [--full, --lite, --legacy]
+  specific_portable_edition: [--full, --lite]
   executable: 'SonicRoute.exe --run-rule "selector"'
   pipe: '\\.\pipe\SonicRoute.RuleCommand.{CommandEdition}.{SessionId}.{UserSid}'
   exit_codes:
