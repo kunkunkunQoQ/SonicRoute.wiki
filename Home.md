@@ -23,8 +23,9 @@
 | 临时切换耳机、调整某个应用或整台设备的音量 | [快速面板和托盘滚轮](01-使用指南#tray-wheel) · [全部输出设备的音量](01-使用指南#all-output-devices) |
 | 边玩游戏边调整声音，或一键静音麦克风 | [默认快捷键和自定义按键](03-快捷键#default-hotkeys) |
 | 游戏启动时自动切换输出，或用外设执行一组操作 | [自动化规则与配方](04-自动化规则#recipe-book) · [用 `sr` 从命令行执行规则](05-命令行执行规则) |
-| 让手机播放电脑声音，或让电脑播放手机声音 | [Full 与 Android App 附近配对](10-设备互联#app-pairing) |
-| 在电脑上操作 Android 应用、传文件或同步文字 | [Full 与 Android 无线调试或 USB 调试](10-设备互联#adb) |
+| 让手机播放电脑声音，或让电脑播放手机声音 | [可选 Android App 附近配对](10-设备互联#app-pairing) · [免装 App 的 ADB 音频](10-设备互联#adb) |
+| 不连电脑，直接在手机上为应用设置播放设备 | [SonicRoute Android App 独立分流](10-设备互联#app-pairing) |
+| 在电脑上操作 Android 应用、传文件或同步文字 | [Full 与 Android 无线调试或 USB 调试（无需手机 App）](10-设备互联#adb) |
 | 在 Windows 上接收 iPhone 或 iPad 的音频和镜像 | [Full 的 AirPlay 接收](10-设备互联#airplay) |
 | 排查无声、设备找不到或规则没执行 | [常见问题](06-常见问题) |
 
@@ -34,6 +35,6 @@
 
 GitHub 便携版与 Microsoft Store 各自分发更新，下载时可在相应页面查看版本和文件。[Windows 2.00 便携版](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.00) · [Microsoft Store Full](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [Microsoft Store Lite](https://apps.microsoft.com/detail/9N37LQ8SMLF6)
 
-**Android App** 与 Windows Full 配对。当前可下载源码 ZIP，安装 APK 可按官方说明自行构建。以后提供的 APK 会列在安卓发行页。[Android App 下载页](https://github.com/kunkunkunQoQ/SonicRoute-App/releases) · [当前安装方式](https://github.com/kunkunkunQoQ/SonicRoute-App/blob/main/README.md#install)
+**SonicRoute Android App（可选，支持手机独立使用）**。与 Windows Full 互联**不强制安装手机端 App**——直接通过 USB 或无线调试（ADB）即可完成电脑与手机互联。安装 Android App（Android 10+）后，除可与 Full 在同一局域网免调试配对外，也可不连电脑在手机上独立为应用设置播放设备或同时输出到第二台设备（切换第三方应用需 Shizuku 或 Root 权限）。正式 APK 已在安卓发行页提供。[Android App 下载页](https://github.com/kunkunkunQoQ/SonicRoute-App/releases) · [安装说明](https://github.com/kunkunkunQoQ/SonicRoute-App/blob/main/README.md#install)
 
 项目采用 GPL-3.0-only，历史版本已授予的许可继续有效。第三方组件按各自许可分发。[源码](https://github.com/kunkunkunQoQ/SonicRoute) · [许可与历史授权说明](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/docs/LICENSING.md) · [问题反馈](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [作者哔哩哔哩](https://b23.tv/TDqSAKM) · [爱发电](https://afdian.com/a/koukou021)

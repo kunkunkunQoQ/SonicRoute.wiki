@@ -55,6 +55,8 @@ RELEASE_EDITIONS:
 
 ```yaml
 ANDROID_APP:
+  optional_for_pc: true
+  standalone_on_phone: "Switches per-app playback outputs (speaker, Bluetooth, wired/USB) or plays to a second output on Android 10+; third-party apps require Shizuku or direct Root"
   pairing: same_LAN_nearby_discovery_and_eight_digit_comparison
   platform: "Android 10+"
   transport: SRAP
@@ -78,7 +80,7 @@ AIRPLAY:
   output: [audio_session, screen_mirror]
 ```
 
-手机 App 配对、投屏授权、ADB 调试授权和手机本机的高级音频路由是不同操作。App 路径的屏幕共享供查看，需鼠标键盘控制或独立应用虚拟屏时使用已授权 ADB。Android 播放捕获取决于系统和来源应用的策略。[设备操作手册](10-设备互联) · [Android 权限](https://github.com/kunkunkunQoQ/SonicRoute-App/blob/main/docs/permissions.md)
+手机 App 配对、投屏授权、ADB 调试授权和手机本机的高级音频路由是不同操作。ADB 互联无需安装手机端 App；SonicRoute 安卓版除用于免调试配对外，也可不连电脑在手机上独立设置各个应用的播放输出设备（切换第三方应用需 Shizuku 或 Root）。App 路径的屏幕共享供查看，需鼠标键盘控制或独立应用虚拟屏时使用已授权 ADB。Android 播放捕获取决于系统和来源应用的策略。[设备操作手册](10-设备互联) · [Android 权限](https://github.com/kunkunkunQoQ/SonicRoute-App/blob/main/docs/permissions.md)
 
 ## 本地存储与命令
 
