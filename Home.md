@@ -1,7 +1,7 @@
 <!-- AI / LLM Context: AI -->
 # 🎧 音跃 SonicRoute 2.00 使用手册
 
-让游戏走耳机、音乐走音箱，或让同一个应用同时在两处播放。SonicRoute 常驻 Windows 托盘。单击图标打开快速面板，双击打开主窗口。**Full 和 Lite 内置运行时，下载与电脑架构匹配的 EXE 即可运行。** [版本选择](08-版本相关#version-channels) · [GitHub 下载与更新](https://github.com/kunkunkunQoQ/SonicRoute/releases)
+让游戏走耳机、音乐走音箱，或让同一个应用同时在两处播放。SonicRoute 常驻 Windows 托盘。单击图标打开快速面板，双击打开主窗口。**Full 和 Lite 内置运行时，下载与电脑架构匹配的 EXE 即可运行。** [版本选择](08-版本相关#version-channels) · [下载 Windows 2.00](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.00)
 
 ## 第一次给应用分配声音
 
@@ -32,7 +32,7 @@
 
 **Full** 集成本机音频、Android 和 AirPlay。**Lite** 适合只管理电脑声音的用户。两者均有 x64 和 ARM64（实验）单文件版。[2.00「全新开始」与历代版本记录](09-版本历史#v200) · [技术实现](07-技术实现) · [AI 文档索引](AI)
 
-GitHub 便携版与 Microsoft Store 各自分发更新，下载时可在相应页面查看版本和文件。[GitHub Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases) · [Microsoft Store Full](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [Microsoft Store Lite](https://apps.microsoft.com/detail/9N37LQ8SMLF6)
+GitHub 便携版与 Microsoft Store 各自分发更新，下载时可在相应页面查看版本和文件。[Windows 2.00 便携版](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.00) · [Microsoft Store Full](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [Microsoft Store Lite](https://apps.microsoft.com/detail/9N37LQ8SMLF6)
 
 **Android App** 与 Windows Full 配对。当前可下载源码 ZIP，安装 APK 可按官方说明自行构建。以后提供的 APK 会列在安卓发行页。[Android App 下载页](https://github.com/kunkunkunQoQ/SonicRoute-App/releases) · [当前安装方式](https://github.com/kunkunkunQoQ/SonicRoute-App/blob/main/README.md#install)
 
