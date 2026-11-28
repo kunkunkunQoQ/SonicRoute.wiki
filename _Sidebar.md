@@ -1,30 +1,24 @@
-## 🎧 音跃 SonicRoute
+## 🎧 音跃 SonicRoute 2.00
 
-[🏠 Wiki 首页](Home) · [📥 下载最新正式版](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest)
+[使用手册首页](Home) · [GitHub 下载](https://github.com/kunkunkunQoQ/SonicRoute/releases)
 
----
+### 日常使用
 
-### 📖 日常使用
+- [快速上手与应用画布](01-使用指南)
+- [音频路由与多设备播放](02-功能特性)
+- [快捷键与托盘滚轮](03-快捷键)
+- [Android 与 AirPlay 互联](10-设备互联)
 
-- [01 · 快速上手与日常使用](01-使用指南)
-- [02 · 核心机制与路由规则](02-功能特性)
-- [03 · 全局快捷键与无感盲操](03-快捷键)
+### 自动化
 
-### 🤖 自动化与极客联动
+- [规则与示例](04-自动化规则)
+- [命令行与外设联动](05-命令行执行规则)
 
-- [04 · 自动化规则与配方库](04-自动化规则)
-- [05 · 命令行与第三方联动](05-命令行执行规则)
+### 排障与版本
 
-### 🛠 排查与底层架构
+- [常见问题](06-常见问题)
+- [技术实现](07-技术实现)
+- [版本选择、下载与升级](08-版本相关#version-channels)
+- [2.00 变化与版本历史](09-版本历史#v200)
 
-- [06 · 常见问题与排障指南](06-常见问题)
-- [07 · 架构设计与技术实现](07-技术实现)
-
-### 📌 版本与归档
-
-- [08 · 版本选型与下载指南](08-版本相关#version-channels)
-- [09 · 版本历史与更新档案](09-版本历史)
-
----
-
-[💬 问题反馈](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [📜 GPL-3.0](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/LICENSE) · [💻 源码仓库](https://github.com/kunkunkunQoQ/SonicRoute) · <sub>[🤖 AI Context](AI)</sub>
+[反馈问题](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [源码](https://github.com/kunkunkunQoQ/SonicRoute) · [AI 索引](AI)
