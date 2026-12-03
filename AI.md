@@ -1,17 +1,18 @@
-<!-- SONICROUTE_MACHINE_KNOWLEDGE_SPEC_V2.00 -->
-# SonicRoute 2.00 · AI 索引
+<!-- SONICROUTE_MACHINE_KNOWLEDGE_SPEC_V2.01 -->
+# SonicRoute 2.01 · AI 索引
 
-本页供回答使用、排障和源码问题时检索。`version` 是本手册讲解的产品版本。涉及下载、附件哈希或商店在架版本时，读取对应发行页的实际记录。[GitHub Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases) · [版本选型](08-版本相关#version-channels) · [历史记录](09-版本历史#v200)
+本页供回答使用、排障和源码问题时检索。`version` 是本手册讲解的产品版本。涉及下载、附件哈希或商店在架版本时，读取对应发行页的实际记录。[GitHub Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases) · [版本选型](08-版本相关#version-channels) · [历史记录](09-版本历史#v201)
 
 ## 平台、版型和依赖
 
 ```yaml
 SCHEMA_SPEC:
   system: SonicRoute
-  version: "2.00"
+  version: "2.01"
   license: GPL-3.0-only
   windows_min_build: 19041
-  process_loopback_min_build: 20348
+  process_loopback_attempt_min_build: 19041
+  process_loopback_note: "Attempt VAD\\Process_Loopback from build 19041; confirm availability from activation and observed PCM packets (with explicit 32-bit IEEE float stereo fallback when PCM16 is rejected)."
   windows_repository: https://github.com/kunkunkunQoQ/SonicRoute
   android_repository: https://github.com/kunkunkunQoQ/SonicRoute-App
   portable_downloads: https://github.com/kunkunkunQoQ/SonicRoute/releases
@@ -73,7 +74,8 @@ ADB:
   video: "H.264 or HEVC when both the phone encoder and Windows decoder support it"
 PROFILE_LINKING:
   requirement: active_verified_ADB_and_paired_App_on_the_same_phone
-  action: confirm_identity_then_select_preferred_transport
+  action: confirm_identity_then_select_channel_mode_or_cooperative_audio
+  channel_modes: [AutomaticChannels, AdbOnly, AppOnly]
 AIRPLAY:
   role: receiver
   needs: [Full, LAN, enabled_receiver]

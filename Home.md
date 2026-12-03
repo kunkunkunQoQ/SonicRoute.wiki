@@ -1,7 +1,7 @@
 <!-- AI / LLM Context: AI -->
-# 🎧 音跃 SonicRoute 2.00 使用手册
+# 🎧 音跃 SonicRoute 2.01 使用手册
 
-让游戏走耳机、音乐走音箱，或让同一个应用同时在两处播放。SonicRoute 常驻 Windows 托盘。单击图标打开快速面板，双击打开主窗口。**Full 和 Lite 内置运行时，下载与电脑架构匹配的 EXE 即可运行。** [版本选择](08-版本相关#version-channels) · [下载 Windows 2.00](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.00)
+让游戏走耳机、音乐走音箱，或让同一个应用同时在两处播放。SonicRoute 常驻 Windows 托盘。单击图标打开快速面板，双击打开主窗口。**Full 和 Lite 内置运行时，下载与电脑架构匹配的 EXE 即可运行。** [版本选择](08-版本相关#version-channels) · [下载 Windows 2.01](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.01)
 
 ## 第一次给应用分配声音
 
@@ -13,7 +13,7 @@
 
 ![SonicRoute 2.00 应用画布，一条实线连接系统默认播放设备，两条虚线连接额外输出。](https://raw.githubusercontent.com/wiki/kunkunkunQoQ/SonicRoute/images/routing-canvas-v2.00.png)
 
-也可以在快速面板里展开电脑应用的行。耳机继续作为主输出时，按住 `Ctrl` 单击音箱即可添加捕获转发，再按住 `Ctrl` 单击音箱即可取消。转发要求 Windows 内部版本 20348 或更高。要为本机应用选择麦克风，请在「设置 → 杂项」打开「麦克风选项」和「在快速面板显示麦克风」，再从应用展开行的「录音」中选择设备。[快速面板的播放和录音设置](01-使用指南#quick-panel-capture)
+也可以在快速面板里展开电脑应用的行。耳机继续作为主输出时，按住 `Ctrl` 单击音箱即可添加捕获转发，再按住 `Ctrl` 单击音箱即可取消。逐进程音频转发从 Windows 10 2004（内部版本 19041）起尝试，实际可用性取决于运行时能否启动捕获并返回 PCM 音频。要为本机应用选择麦克风，请在「设置 → 杂项」打开「麦克风选项」和「在快速面板显示麦克风」，再从应用展开行的「录音」中选择设备。[快速面板的播放和录音设置](01-使用指南#quick-panel-capture)
 
 ## 按需要查找
 
@@ -31,9 +31,9 @@
 
 ## 版本与项目资料
 
-**Full** 集成本机音频、Android 和 AirPlay。**Lite** 适合只管理电脑声音的用户。两者均有 x64 和 ARM64（实验）单文件版。[2.00「全新开始」与历代版本记录](09-版本历史#v200) · [技术实现](07-技术实现) · [AI 文档索引](AI)
+**Full** 集成本机音频、Android 和 AirPlay。**Lite** 适合只管理电脑声音的用户。两者均有 x64 和 ARM64（实验）单文件版。[2.01 与历代版本记录](09-版本历史#v201) · [技术实现](07-技术实现) · [AI 文档索引](AI)
 
-GitHub 便携版与 Microsoft Store 各自分发更新，下载时可在相应页面查看版本和文件。[Windows 2.00 便携版](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.00) · [Microsoft Store Full](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [Microsoft Store Lite](https://apps.microsoft.com/detail/9N37LQ8SMLF6)
+GitHub 便携版与 Microsoft Store 各自分发更新，下载时可在相应页面查看版本和文件。[Windows 2.01 便携版](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.01) · [Microsoft Store Full](https://apps.microsoft.com/detail/9NQZGRTPM1NT) · [Microsoft Store Lite](https://apps.microsoft.com/detail/9N37LQ8SMLF6)
 
 **SonicRoute Android App（可选，支持手机独立使用）**。与 Windows Full 互联**不强制安装手机端 App**——直接通过 USB 或无线调试（ADB）即可完成电脑与手机互联。安装 Android App（Android 10+）后，除可与 Full 在同一局域网免调试配对外，也可不连电脑在手机上独立为应用设置播放设备或同时输出到第二台设备（切换第三方应用需 Shizuku 或 Root 权限）。正式 APK 已在安卓发行页提供。[Android App 下载页](https://github.com/kunkunkunQoQ/SonicRoute-App/releases) · [安装说明](https://github.com/kunkunkunQoQ/SonicRoute-App/blob/main/README.md#install)
 
