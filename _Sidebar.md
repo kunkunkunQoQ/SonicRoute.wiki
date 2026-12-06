@@ -1,4 +1,4 @@
-## 🎧 音跃 SonicRoute 2.01
+## 🎧 音跃 SonicRoute 2.02
 
 [使用手册首页](Home) · [GitHub 下载](https://github.com/kunkunkunQoQ/SonicRoute/releases)
 
@@ -7,7 +7,7 @@
 - [快速上手与应用画布](01-使用指南)
 - [音频路由与多设备播放](02-功能特性)
 - [快捷键与托盘滚轮](03-快捷键)
-- [Android 与 AirPlay 互联](10-设备互联)
+- [设备互联（Android / Windows / 蓝牙 / AirPlay）](10-设备互联)
 
 ### 自动化
 
@@ -19,6 +19,6 @@
 - [常见问题](06-常见问题)
 - [技术实现](07-技术实现)
 - [版本选择、下载与升级](08-版本相关#version-channels)
-- [2.01 变化与版本历史](09-版本历史#v201)
+- [2.02 变化与版本历史](09-版本历史#v202)
 
 [反馈问题](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [源码](https://github.com/kunkunkunQoQ/SonicRoute) · [AI 索引](AI)

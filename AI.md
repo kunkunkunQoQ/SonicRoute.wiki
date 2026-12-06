@@ -1,14 +1,14 @@
-<!-- SONICROUTE_MACHINE_KNOWLEDGE_SPEC_V2.01 -->
-# SonicRoute 2.01 · AI 索引
+<!-- SONICROUTE_MACHINE_KNOWLEDGE_SPEC_V2.02 -->
+# SonicRoute 2.02 · AI 索引
 
-本页供回答使用、排障和源码问题时检索。`version` 是本手册讲解的产品版本。涉及下载、附件哈希或商店在架版本时，读取对应发行页的实际记录。[GitHub Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases) · [版本选型](08-版本相关#version-channels) · [历史记录](09-版本历史#v201)
+本页供回答使用、排障和源码问题时检索。`version` 是本手册讲解的产品版本。涉及下载、附件哈希或商店在架版本时，读取对应发行页的实际记录。[GitHub Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases) · [版本选型](08-版本相关#version-channels) · [历史记录](09-版本历史#v202) · [开发节奏公告（#14）](08-版本相关#dev-notice)
 
 ## 平台、版型和依赖
 
 ```yaml
 SCHEMA_SPEC:
   system: SonicRoute
-  version: "2.01"
+  version: "2.02"
   license: GPL-3.0-only
   windows_min_build: 19041
   process_loopback_attempt_min_build: 19041
@@ -18,25 +18,28 @@ SCHEMA_SPEC:
   portable_downloads: https://github.com/kunkunkunQoQ/SonicRoute/releases
   stable_metadata: https://api.github.com/repos/kunkunkunQoQ/SonicRoute/releases/latest
   wpf_reference_tag: v1.36
+  maintenance_notice_2026_12_06:
+    issue: https://github.com/kunkunkunQoQ/SonicRoute/issues/14
+    summary: "Updates temporarily slowed due to studies/exams; expected to resume around mid-January 2027; project remains maintained."
 RELEASE_EDITIONS:
   Full:
     architectures: [x64, arm64]
     deployment: native_aot_self_contained_exe
     runtime: ".NET 10 included"
     ui: Win32 / Direct2D / DirectWrite
-    features: [pc_audio, routing_canvas, automation, android_app_pairing, adb, airplay_receiver]
+    features: [pc_audio, routing_canvas, automation, theme_background_crop, v2_srconfig_transfer, windows_link, bluetooth_a2dp_receiver, android_app_pairing, adb, airplay_receiver]
   Lite:
     architectures: [x64, arm64]
     deployment: native_aot_self_contained_exe
     runtime: ".NET 10 included"
     ui: Win32 / Direct2D / DirectWrite
-    features: [pc_audio, routing_canvas, automation]
+    features: [pc_audio, routing_canvas, automation, theme_background_crop, v2_srconfig_transfer]
   arm64_hardware_status: experimental
   portable_update_selection: [edition, runtime, architecture]
   store_update_provider: Microsoft Store
 ```
 
-桌面系统要求为 Windows 10 2004 或更高版本、Windows 11。普通应用路由和特定进程树的音频捕获有各自的系统门槛。旧 WPF Full/Lite 1.36 需要额外的 .NET 10 Desktop Runtime。Windows Link 的 PC 对 PC 功能位于独立 Beta 分支。[版型与历史运行要求](08-版本相关) · [微软进程回环示例](https://learn.microsoft.com/en-us/samples/microsoft/windows-classic-samples/applicationloopbackaudio-sample/)
+桌面系统要求为 Windows 10 2004（内部版本 19041）或更高版本、Windows 11。普通应用路由和特定进程树的音频捕获有各自的系统门槛。旧 WPF Full/Lite 1.36 需要额外的 .NET 10 Desktop Runtime。Windows Link（PC 间局域网音频共享与文件互传）与蓝牙 A2DP 接收自 2.02 起内置于 Full。[版型与历史运行要求](08-版本相关) · [微软进程回环示例](https://learn.microsoft.com/en-us/samples/microsoft/windows-classic-samples/applicationloopbackaudio-sample/)
 
 ## 按问题跳转
 
@@ -47,10 +50,11 @@ RELEASE_EDITIONS:
 | 应用重启或耳机重新连接 | Windows 持久化原生端点，SonicRoute 保存和恢复多输出组合。本机关掉 SonicRoute 后，附加转发停止 | [多输出恢复](07-技术实现#v134-多输出播放与恢复) · [恢复逻辑](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/SonicRoute/AppPlaybackRestore.cs) |
 | 快捷键或托盘作用于另一应用 | 核对「默认控制的应用」、应用是否允许自动切换，以及设备顶部与应用行的作用范围 | [快捷键](03-快捷键) · [目标选择顺序](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/SonicRoute.Core/CurrentAppSelection.cs) |
 | Android 连接、文件或画面 | 核对 Windows 是否为 Full，再确认当前连接选的是 App 还是 ADB。App 八位核对码、ADB 六位配对码、ADB 已配对设备的连接端口用途不同 | [Android 互联](10-设备互联) · [Windows 设备集成](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/docs/sonicroute-windows-android.md) |
-| AirPlay 发现、镜像或无声 | 检查 Full、接收开关、可用 IPv4 局域网和发送端音轨。镜像窗口出现并不代表有可用音轨 | [AirPlay 接收](10-设备互联#airplay) · [接收器](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/SonicRoute.AndroidAudio/AirPlay/AirPlayReceiver.cs) |
-| 自动化没有执行 | 区分触发方式、规则是否启用、手动执行与步骤错误。应用启动和退出依赖进程事件，定时规则有独立计划 | [规则与配方](04-自动化规则) · [宿主自动化](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/Automation/ProductAutomation.cs) |
+| AirPlay 与蓝牙接收 | 检查 Full、接收开关、Win10 2004+ A2DP 支持、可用 IPv4 局域网与目标输出选择 | [设备互联](10-设备互联) · [蓝牙接收](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/Bluetooth/BluetoothReceiver.cs) · [AirPlay](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/SonicRoute.AndroidAudio/AirPlay/AirPlayReceiver.cs) |
+| Windows Link 局域网电脑互联 | 核对两端均运行 Full、UDP 41075 与 TCP 41076–41091 连通性及 8 位配对码；注意不含窗口/屏幕共享 | [Windows Link](10-设备互联#windows-link) · [WindowsLink 源码](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/WindowsLink/WindowsLink.cs) |
+| 自动化没有执行 | 区分触发方式、规则是否启用、手动执行与步骤错误。应用启动和退出依赖进程事件（`ProcessTraceNames` 核对时间戳防截断误判） | [规则与配方](04-自动化规则) · [宿主自动化](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/Automation/ProductAutomation.cs) |
 | 命令行、Stream Deck 或 AutoHotkey | `sr` 查找当前用户会话里的运行实例。`SonicRoute.exe --run-rule` 在无实例时可创建临时宿主。诊断命令 `--control` 仅供隔离实例使用 | [命令行和退出码](05-命令行执行规则) · [程序入口](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/Program.cs) |
-| 配置迁移、崩溃、CPU 或内存 | 先确认版型、渠道、应用数据目录，以及当时是否有窗口、电平表、活动转发或投屏。隔离基准的测量值仅对应其场景 | [常见问题](06-常见问题) · [架构、存储与构建](07-技术实现) |
+| 配置迁移、背景图、CPU 或内存 | `.srconfig` v2 通过 `--restore-configuration` 事务化恢复并保留本机配对/自启边界；`UiFrameClock` 按需重绘动画 | [配置备份](01-使用指南#7-配置备份) · [架构、存储与构建](07-技术实现) |
 
 ## Full 设备能力
 
@@ -80,6 +84,15 @@ AIRPLAY:
   role: receiver
   needs: [Full, LAN, enabled_receiver]
   output: [audio_session, screen_mirror]
+WINDOWS_LINK:
+  role: [source, receiver]
+  needs: [Full, same_LAN, UDP_41075_discovery_or_manual_endpoint, TLS13_P256_eight_digit_pairing, TCP_41076_41091]
+  features: [app_audio_sharing, whole_pc_audio_sharing, local_or_dual_or_android_playback, bidirectional_file_folder_transfer]
+  window_or_screen_sharing: false
+BLUETOOTH_RECEPTION:
+  role: receiver
+  needs: [Full, windows_10_2004_build_19041_plus, WinRT_AudioPlaybackConnection, paired_bluetooth_source]
+  features: [a2dp_sink_capture_hiding, speaker_or_android_routing, endpoint_recovery]
 ```
 
 手机 App 配对、投屏授权、ADB 调试授权和手机本机的高级音频路由是不同操作。ADB 互联无需安装手机端 App；SonicRoute 安卓版除用于免调试配对外，也可不连电脑在手机上独立设置各个应用的播放输出设备（切换第三方应用需 Shizuku 或 Root）。App 路径的屏幕共享供查看，需鼠标键盘控制或独立应用虚拟屏时使用已授权 ADB。Android 播放捕获取决于系统和来源应用的策略。[设备操作手册](10-设备互联) · [Android 权限](https://github.com/kunkunkunQoQ/SonicRoute-App/blob/main/docs/permissions.md)
@@ -100,6 +113,8 @@ DATA_PATHS:
   phone_profiles_full: android-phone.json
   phone_stream_settings_full: android-audio.json
   phone_clipboard_full: phone-clipboard.json
+  windows_link_full: windows-link.json
+  portable_config_archive: "v2 .srconfig (--restore-configuration transactional rollback; excludes local trust, autostart, update timestamp, receiver PIN/switches)"
 CLI_AND_SHORT_COMMAND_SPEC:
   selectors: [rule_name, rule_id]
   running_instance: 'sr "selector"'
