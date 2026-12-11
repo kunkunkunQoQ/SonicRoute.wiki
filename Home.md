@@ -37,4 +37,4 @@ GitHub 便携版与 Microsoft Store 各自分发更新，下载时可在相应�
 
 **SonicRoute Android App（可选，支持手机独立使用）**。与 Windows Full 互联**不强制安装手机端 App**——直接通过 USB 或无线调试（ADB）即可完成电脑与手机互联。安装 Android App（Android 10+）后，除可与 Full 在同一局域网免调试配对外，也可不连电脑在手机上独立为应用设置播放设备或同时输出到第二台设备（切换第三方应用需 Shizuku 或 Root 权限）。正式 APK 已在安卓发行页提供。[Android App 下载页](https://github.com/kunkunkunQoQ/SonicRoute-App/releases) · [安装说明](https://github.com/kunkunkunQoQ/SonicRoute-App/blob/main/README.md#install)
 
-项目采用 GPL-3.0-only，历史版本已授予的许可继续有效。第三方组件按各自许可分发。[源码](https://github.com/kunkunkunQoQ/SonicRoute) · [许可与历史授权说明](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/docs/LICENSING.md) · [问题反馈](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [作者哔哩哔哩](https://b23.tv/TDqSAKM) · [爱发电](https://afdian.com/a/koukou021)
+项目采用 GPL-3.0-only，历史版本已授予的许可继续有效。第三方组件按各自许可分发。[源码](https://github.com/kunkunkunQoQ/SonicRoute) · [许可与历史授权说明](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/docs/LICENSING.md) · [社区讨论](https://github.com/kunkunkunQoQ/SonicRoute/discussions) · [问题反馈](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [作者哔哩哔哩](https://b23.tv/TDqSAKM) · [爱发电](https://afdian.com/a/koukou021)

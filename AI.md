@@ -14,6 +14,7 @@ SCHEMA_SPEC:
   process_loopback_attempt_min_build: 19041
   process_loopback_note: "Attempt VAD\\Process_Loopback from build 19041; confirm availability from activation and observed PCM packets (with explicit 32-bit IEEE float stereo fallback when PCM16 is rejected)."
   windows_repository: https://github.com/kunkunkunQoQ/SonicRoute
+  discussions: https://github.com/kunkunkunQoQ/SonicRoute/discussions
   android_repository: https://github.com/kunkunkunQoQ/SonicRoute-App
   portable_downloads: https://github.com/kunkunkunQoQ/SonicRoute/releases
   stable_metadata: https://api.github.com/repos/kunkunkunQoQ/SonicRoute/releases/latest
