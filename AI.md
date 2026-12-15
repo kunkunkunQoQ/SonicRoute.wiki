@@ -121,7 +121,7 @@ DATA_PATHS:
   phone_profiles_full: android-phone.json
   phone_stream_settings_full: android-audio.json
   phone_clipboard_full: phone-clipboard.json
-  windows_link_full: 'windows-link.json (includes optional Internet relay endpoint/key; protect)'
+  windows_link_full: 'windows-link.json (includes optional Internet relay endpoint, key, and certificate fingerprint; protect)'
   portable_config_archive: "v2 .srconfig (--restore-configuration transactional rollback; excludes local trust, autostart, update timestamp, receiver PIN/switches)"
 CLI_AND_SHORT_COMMAND_SPEC:
   selectors: [rule_name, rule_id]
