@@ -1,4 +1,4 @@
-## 🎧 音跃 SonicRoute 2.02
+## 🎧 音跃 SonicRoute 2.10
 
 [使用手册首页](Home) · [GitHub 下载](https://github.com/kunkunkunQoQ/SonicRoute/releases)
 
@@ -19,6 +19,6 @@
 - [常见问题](06-常见问题)
 - [技术实现](07-技术实现)
 - [版本选择、下载与升级](08-版本相关#version-channels)
-- [2.02 变化与版本历史](09-版本历史#v202)
+- [2.10 变化与版本历史](09-版本历史#v210)
 
 [社区讨论](https://github.com/kunkunkunQoQ/SonicRoute/discussions) · [反馈问题](https://github.com/kunkunkunQoQ/SonicRoute/issues) · [源码](https://github.com/kunkunkunQoQ/SonicRoute) · [AI 索引](AI)
