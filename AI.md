@@ -1,14 +1,14 @@
-<!-- SONICROUTE_MACHINE_KNOWLEDGE_SPEC_V2.11 -->
-# SonicRoute 2.11 · AI 索引
+<!-- SONICROUTE_MACHINE_KNOWLEDGE_SPEC -->
+# SonicRoute · AI 索引
 
-本页供回答使用、排障和源码问题时检索。`version` 是本手册讲解的产品版本（不含插件系统）。涉及下载、附件哈希或商店在架版本时，读取对应发行页的实际记录。[GitHub Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases) · [版本选型](08-版本相关#version-channels) · [历史记录](09-版本历史#v211) · [开发节奏公告（#14）](08-版本相关#dev-notice)
+本页为常青检索摘要，供回答使用、排障和架构问题时快速定位。**实时版本号、附件哈希与源码级符号索引**以 [GitHub Releases Latest](https://github.com/kunkunkunQoQ/SonicRoute/releases/latest)、仓库 [`build/Version.props`](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/build/Version.props) 与自动生成的 [README.ai.md](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/README.ai.md) 为准。[版本选型](08-版本相关#version-channels) · [历史记录](09-版本历史) · [开发节奏公告（#14）](08-版本相关#dev-notice)
 
 ## 平台、版型和依赖
 
 ```yaml
 SCHEMA_SPEC:
   system: SonicRoute
-  version: "2.11"
+  version_source: "https://api.github.com/repos/kunkunkunQoQ/SonicRoute/releases/latest (source: build/Version.props)"
   license: GPL-3.0-only
   windows_min_build: 19041
   process_loopback_attempt_min_build: 19041
@@ -28,13 +28,13 @@ RELEASE_EDITIONS:
     deployment: native_aot_self_contained_exe
     runtime: ".NET 10 included"
     ui: Win32 / Direct2D / DirectWrite
-    features: [pc_audio, routing_canvas, audio_groups, volume_links, multi_output_sync_window, automation_8x41, execution_history, theme_background_crop, window_placement, v2_srconfig_transfer, windows_link, windows_link_drive_share, windows_link_relay, bluetooth_a2dp_receiver, whole_pc_audio_to_phone, android_app_pairing, adb, airplay_receiver]
+    features: [pc_audio, routing_canvas, native_plugins_api1, audio_groups, volume_links, multi_output_sync_window, experimental_endpoint_loopback, automation_9x42, execution_history, theme_background_crop, window_placement, v2_srconfig_transfer, windows_link, windows_link_drive_share, windows_link_relay, bluetooth_a2dp_receiver, whole_pc_audio_to_phone, android_app_pairing, adb, airplay_receiver]
   Lite:
     architectures: [x64, arm64]
     deployment: native_aot_self_contained_exe
     runtime: ".NET 10 included"
     ui: Win32 / Direct2D / DirectWrite
-    features: [pc_audio, routing_canvas, audio_groups, volume_links, multi_output_sync_window, automation_8x41, execution_history, theme_background_crop, window_placement, v2_srconfig_transfer]
+    features: [pc_audio, routing_canvas, native_plugins_api1, audio_groups, volume_links, multi_output_sync_window, experimental_endpoint_loopback, automation_9x42, execution_history, theme_background_crop, window_placement, v2_srconfig_transfer]
   arm64_hardware_status: experimental
   portable_update_selection: [edition, runtime, architecture]
   store_update_provider: Microsoft Store
@@ -51,19 +51,19 @@ RELEASE_EDITIONS:
 | 应用重启或耳机重新连接 | Windows 持久化原生端点，SonicRoute 保存和恢复多输出组合。本机关掉 SonicRoute 后，附加转发停止 | [多输出恢复](07-技术实现#v134-多输出播放与恢复) · [恢复逻辑](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/Routing/AppPlaybackRestore.cs) |
 | 把多个应用归为一组或联动多路输出的音量 | 分组是画布上的逻辑控制层；音量联动只作用于输出音量面板中带联动标记的输出，不等于快速面板的多选附加输出；同步窗口只对齐阈值内的本地输出，默认为 45 ms、0 关闭同步 | [音频分组](01-使用指南#audio-groups) · [音量联动](02-功能特性#volume-link) · [实现](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/Audio/ProductAudio.Links.cs) |
 | 快捷键或托盘作用于另一应用 | 核对「默认控制的应用」、应用是否允许自动切换，以及设备顶部与应用行的作用范围 | [快捷键](03-快捷键) · [目标选择顺序](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/SonicRoute.Core/CurrentAppSelection.cs) |
-| Android 连接、文件或画面 | 核对 Windows 是否为 Full，再确认当前连接选的是 App 还是 ADB。App 八位核对码、ADB 六位配对码、ADB 已配对设备的连接端口用途不同；2.11 修复 BoringSSL/小米仅组播 ADB 配对回复；Android 1.3/1.4 支持动态增删最多 32 个采集应用，1.4 另支持热点（UDP 41077）、共享横幅/复用时长、可选整屏操控（`display.input`）与前台纯文本剪贴板 | [Android 互联](10-设备互联) · [Windows 设备集成](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/docs/sonicroute-windows-android.md) |
+| Android 连接、文件或画面 | 核对 Windows 是否为 Full，再确认当前连接选的是 App 还是 ADB。App 八位核对码、ADB 六位配对码、ADB 已配对设备的连接端口用途不同；已采用 BoringSSL/小米仅组播 ADB 配对回复修复；Android 1.3+/1.4+ 支持动态增删最多 32 个采集应用、热点（UDP 41077）、共享横幅/复用时长、可选整屏操控（`display.input`）与前台纯文本剪贴板 | [Android 互联](10-设备互联) · [Windows 设备集成](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/docs/sonicroute-windows-android.md) |
 | AirPlay 与蓝牙接收 | 检查 Full、接收开关、Win10 2004+ A2DP 支持、可用 IPv4 局域网与目标输出选择 | [设备互联](10-设备互联) · [蓝牙接收](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/Bluetooth/BluetoothReceiver.cs) · [AirPlay](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/SonicRoute.AndroidAudio/AirPlay/AirPlayReceiver.cs) |
-| Windows Link 局域网电脑互联 | 核对两端均运行 Full、UDP 41075 与 TCP 41076–41091 连通性及 8 位配对码；2.11 新增本地盘符共享；2.10 可选自建外网中继（`tools/windows-link-relay/relay.py`，默认 TCP 41443，仅转发内层 TLS，首配仍在同一局域网），注意不含窗口/屏幕共享 | [Windows Link](10-设备互联#windows-link) · [WindowsLink 源码](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/WindowsLink/WindowsLink.cs) |
+| Windows Link 局域网电脑互联 | 核对两端均运行 Full、UDP 41075 与 TCP 41076–41091 连通性及 8 位配对码；支持本地盘符共享与可选自建外网中继（`tools/windows-link-relay/relay.py`，默认 TCP 41443，仅转发内层 TLS，首配仍在同一局域网），注意不含窗口/屏幕共享 | [Windows Link](10-设备互联#windows-link) · [WindowsLink 源码](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/WindowsLink/WindowsLink.cs) |
 | 自动化没有执行 | 区分触发方式、规则是否启用、手动执行与步骤错误；分组目标规则需使用现有分组，执行记录默认关闭且需在实验设置开启（1–64 MB 上限，默认 4 MB）。应用启动和退出依赖进程事件（`ProcessTraceNames` 核对时间戳防截断误判） | [规则与配方](04-自动化规则) · [宿主自动化](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/Automation/ProductAutomation.cs) |
 | 命令行、Stream Deck 或 AutoHotkey | `sr` 查找当前用户会话里的运行实例。`SonicRoute.exe --run-rule` 在无实例时可创建临时宿主。诊断命令 `--control` 仅供隔离实例使用 | [命令行和退出码](05-命令行执行规则) · [程序入口](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/Program.cs) |
 | 配置迁移、背景图、CPU 或内存 | `.srconfig` v2 通过 `--restore-configuration` 事务化恢复并保留本机配对/自启边界；`UiFrameClock` 按需重绘动画 | [配置备份](01-使用指南#7-配置备份) · [架构、存储与构建](07-技术实现) |
+| 插件导入、热重载或插件导致无法启动 | 四种运行时（`declarative`/`process`/`native_dsp`/`hybrid`），按版型隔离在 `Plugins\<Full|Lite>\`；异常时退出实例后用 `SonicRoute.exe --safe-mode --main` 恢复（已有实例运行则退出码 `6`） | [插件系统](11-插件系统) · [插件协议](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/docs/PLUGIN_PROTOCOL.md) |
 
 ## Full 设备能力
 
 ```yaml
 ANDROID_APP:
-  version: "1.4"
-  versionCode: 6
+  version_source: "https://api.github.com/repos/kunkunkunQoQ/SonicRoute-App/releases/latest"
   optional_for_pc: true
   standalone_on_phone: "Switches per-app playback outputs (speaker, Bluetooth, wired/USB) or plays to a second output on Android 10+; third-party apps require Shizuku or direct Root"
   pairing: same_LAN_or_hotspot_UDP_41077_and_eight_digit_comparison
@@ -146,7 +146,7 @@ CLI_AND_SHORT_COMMAND_SPEC:
 Full 和 Lite 的普通便携版沿用现有用户目录。商店由 Windows 按包身份管理数据和更新，显式隔离配置的测试实例使用各自的目录。[数据根目录](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/Protocol/CandidateEnvironment.cs) · [配置读写](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/SonicRoute.Core/ConfigService.cs) · [命令客户端](https://github.com/kunkunkunQoQ/SonicRoute/blob/master/Native/Product/Protocol/RuleCommand.ps1)
 
 <details>
-<summary>自动化触发与动作编号（2.11：8 个触发器，41 个动作）</summary>
+<summary>自动化触发与动作编号（2.20+：9 个触发器，42 个动作；v2.11 为 8 个触发器 / 41 个动作；最新源码以 AutoRule.cs 为准）</summary>
 
 ```yaml
 DOMAIN_ENUM_REGISTRY:
@@ -159,6 +159,7 @@ DOMAIN_ENUM_REGISTRY:
     5: { name: Startup, scope: LIFECYCLE_EVENT, desc: "SonicRoute app boot completion (once per run)" }
     6: { name: ExternalAudioConnected, scope: EXTERNAL_AUDIO, desc: "Matching external audio source connects (Full only)" }
     7: { name: ExternalAudioDisconnected, scope: EXTERNAL_AUDIO, desc: "Matching external audio source disconnects (Full only)" }
+    8: { name: Plugin, scope: PLUGIN_EVENT, desc: "Event emitted by an enabled plugin (2.20+)" }
 
   AutoRuleAction:
     0: { name: SetSystemOutput, target: DEFAULT_RENDER_DEVICE, param: DeviceID }
@@ -202,6 +203,7 @@ DOMAIN_ENUM_REGISTRY:
     38: { name: ToggleCurrentAppInputMute, target: RUNTIME_CURRENT_APP_CAPTURE_SESSION, param: TOGGLE }
     41: { name: CycleGroupOutput, target: AUDIO_GROUP_ROUTING, param: "Group target; cycles the next visible playback device" }
     42: { name: CycleGroupInput, target: AUDIO_GROUP_CAPTURE_ROUTING, param: "Group target; cycles the next visible capture device" }
+    43: { name: Plugin, target: PLUGIN_ACTION, param: "PluginID, ActionID (2.20+)" }
 ```
 
 </details>
